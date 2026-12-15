@@ -131,7 +131,23 @@ CSS = """
 @media (prefers-color-scheme:dark){:root{--bg:#10141b;--card:#171c25;--ink:#e6eaf0;--sub:#9aa5b5;--line:#2a3140;--brand:#0b1f40;--accent:#64b5f6;--soft:#1a2535}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;line-height:1.6}
 .wrap{max-width:780px;margin:0 auto;padding:0 16px 40px}
-header{background:var(--brand);color:#fff;padding:26px 16px 22px;text-align:center}
+header{position:relative;background:var(--brand);color:#fff;padding:26px 16px 22px;text-align:center}
+.calbtn{position:absolute;top:12px;right:12px;color:#fff;text-decoration:none;font-size:13px;border:1px solid rgba(255,255,255,.45);border-radius:8px;padding:5px 10px;background:rgba(255,255,255,.08)}
+.calbtn:hover{background:rgba(255,255,255,.2)}
+.past{background:#fff4e5;color:#7a4b00;border:1px solid #ffd59e;border-radius:8px;padding:8px 12px;margin:12px 0 0;font-size:13px}
+.past a{color:inherit;font-weight:700}
+@media (prefers-color-scheme:dark){.past{background:#3a2a10;color:#ffd59e;border-color:#6b4a14}}
+.cal{width:100%;border-collapse:collapse;table-layout:fixed}
+.cal th{font-size:12px;color:var(--sub);font-weight:400;padding:4px 0}
+.cal td{text-align:center;padding:3px}
+.cal td a,.cal td span{display:block;padding:9px 0;border-radius:8px;font-size:14px;text-decoration:none}
+.cal td span{color:var(--line)}
+.cal td a{background:var(--soft);color:var(--ink);font-weight:700}
+.cal td a:hover{background:var(--accent);color:#fff}
+.cal td a.today{background:var(--brand);color:#fff}
+.cal th:first-child,.cal td:first-child a{color:#d32f2f}
+.hl{list-style:none;padding:0;margin:0}.hl li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.hl li:last-child{border:0}.hl b{display:inline-block;width:92px;color:var(--accent)}.hl a{color:var(--ink);text-decoration:none}
 header .k{color:#7cc4ff;font-size:13px;font-weight:700;letter-spacing:2px}
 header h1{margin:6px 0 4px;font-size:22px}header .d{font-size:14px;opacity:.85}
 nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -181,11 +197,14 @@ def frame(d, active, inner, root):
     for i, s in enumerate(d["sections"]):
         tabs.append(f'<a href="s{i}.html" class="{"on" if active == i else ""}">{s["icon"]} {e(s["name"])}</a>')
     tabs.append(f'<a href="{root}weekly.html" class="{"on" if active == "weekly" else ""}">🗓 주간 요약</a>')
-    tabs.append(f'<a href="{root}archive.html">🗂 지난 브리핑</a>')
+    tabs.append(f'<a href="{root}archive.html">📅 날짜별 보기</a>')
     title = {"all": "종합", "weekly": "주간 요약"}.get(active) if not isinstance(active, int) else d["sections"][active]["name"]
     if active != "weekly":
         inner = market_html(d) + inner
-    return page(f"{title} · {CONFIG['title']} {d['date']}", f"""<header><div class="k">DAILY MARITIME BRIEFING</div>
+    if root and active != "weekly":
+        inner = (f'<div class="past">📅 {d["date"]} 브리핑을 보고 있습니다 · '
+                 f'<a href="{root}index.html">오늘 브리핑으로</a> · <a href="{root}archive.html">다른 날짜</a></div>') + inner
+    return page(f"{title} · {CONFIG['title']} {d['date']}", f"""<header><a class="calbtn" href="{root}archive.html">📅 달력</a><div class="k">DAILY MARITIME BRIEFING</div>
 <h1>{e(CONFIG['title'])}</h1><div class="d">{dt.strftime('%Y년 %m월 %d일')} · {dt.strftime('%H:%M')} 갱신</div></header>
 <nav class="tabs"><div class="in">{''.join(tabs)}</div></nav><div class="wrap">{inner}
 <footer>구글 뉴스 RSS에서 최근 {CONFIG.get('hours', 36)}시간 기사를 자동으로 모았고, 종합 정리는 AI가 기사 제목을 바탕으로 작성했습니다. 정확한 내용은 원문을 확인하세요. 기사 저작권은 각 언론사에 있습니다.</footer></div>""")
@@ -304,6 +323,49 @@ def write_day(d, folder, root):
         (folder / f"s{i}.html").write_text(render_section(d, i, root), encoding="utf-8")
 
 
+def render_calendar(days):
+    """날짜별 보기: 월 달력에서 브리핑이 있는 날을 누르면 그날 브리핑으로 간다."""
+    import calendar
+    info = {}
+    for f in days:
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            info[f.stem] = (d.get("summary") or {}).get("headline", "")
+        except Exception:
+            info[f.stem] = ""
+    latest = days[0].stem
+    months = sorted({k[:7] for k in info}, reverse=True)
+    out = []
+    for ym in months:
+        y, m = int(ym[:4]), int(ym[5:7])
+        rows = []
+        for week in calendar.Calendar(firstweekday=6).monthdayscalendar(y, m):
+            cells = []
+            for day in week:
+                if not day:
+                    cells.append("<td></td>")
+                    continue
+                key = f"{y:04d}-{m:02d}-{day:02d}"
+                if key in info:
+                    href = "index.html" if key == latest else f"d/{key}/index.html"
+                    cls = ' class="today"' if key == latest else ""
+                    cells.append(f'<td><a{cls} href="{href}" title="{e(info[key])}">{day}</a></td>')
+                else:
+                    cells.append(f"<td><span>{day}</span></td>")
+            rows.append("<tr>" + "".join(cells) + "</tr>")
+        head = "".join(f"<th>{w}</th>" for w in "일월화수목금토")
+        lis = "".join(
+            f'<li><b>{k[5:].replace("-", "/")} ({"월화수목금토일"[datetime.fromisoformat(k).weekday()]})</b>'
+            f'<a href="{"index.html" if k == latest else f"d/{k}/index.html"}">{e(info[k]) or "브리핑 보기"}</a></li>'
+            for k in sorted((k for k in info if k.startswith(ym)), reverse=True))
+        out.append(f'<section><h2>{y}년 {m}월</h2><table class="cal"><tr>{head}</tr>{"".join(rows)}</table></section>'
+                   f'<section><h2>{m}월 브리핑 한 줄 요약</h2><ul class="hl">{lis}</ul></section>')
+    body = f"""<header><a class="calbtn" href="index.html">📰 오늘</a><div class="k">ARCHIVE</div><h1>날짜별 브리핑</h1>
+<div class="d">색칠된 날짜를 누르면 그날의 브리핑을 볼 수 있습니다</div></header>
+<div class="wrap"><p><a href="index.html">← 오늘 브리핑</a> · <a href="weekly.html">🗓 주간 요약</a></p>{"".join(out)}</div>"""
+    return page("날짜별 브리핑", body)
+
+
 def build():
     PUBLIC.mkdir(exist_ok=True)
     days = sorted(ARCHIVE.glob("2*.json"), reverse=True)[: CONFIG.get("keep_days", 60)]
@@ -314,10 +376,7 @@ def build():
         write_day(d, PUBLIC / "d" / d["date"], "../../")
         if n == 0:
             write_day(d, PUBLIC, "")
-    links = "".join(f'<a href="d/{f.stem}/index.html">{f.stem}</a>' for f in days)
-    body = f"""<header><div class="k">ARCHIVE</div><h1>지난 브리핑</h1></header>
-<div class="wrap"><p><a href="index.html">← 오늘 브리핑</a></p><section class="arch">{links}</section></div>"""
-    (PUBLIC / "archive.html").write_text(page("지난 브리핑", body), encoding="utf-8")
+    (PUBLIC / "archive.html").write_text(render_calendar(days), encoding="utf-8")
     latest = json.loads(days[0].read_text(encoding="utf-8"))
     (PUBLIC / "weekly.html").write_text(render_weekly(latest), encoding="utf-8")
     print(f"페이지 생성: {len(days)}일치 → {PUBLIC}")

@@ -1,7 +1,7 @@
 {
  "title": "오늘의 해운 브리핑",
  "hours": 36,
- "keep_days": 60,
+ "keep_days": 400,
  "exclude_sources": [
   "Vietnam.vn",
   "gCaptain Forum"
