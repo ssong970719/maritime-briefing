@@ -3,7 +3,8 @@
  "hours": 36,
  "keep_days": 60,
  "exclude_sources": [
-  "Vietnam.vn"
+  "Vietnam.vn",
+  "gCaptain Forum"
  ],
  "sections": [
   {
@@ -138,7 +139,9 @@
     "shipping freight rates",
     "ship management",
     "IMO shipping regulation",
-    "tanker market"
+    "tanker market",
+    "site:splash247.com",
+    "site:gcaptain.com"
    ],
    "require": [
     "ship",
@@ -153,6 +156,119 @@
     "maritime",
     "charter"
    ]
+  },
+  {
+   "name": "관심 회사",
+   "icon": "🏢",
+   "lang": "ko",
+   "max": 10,
+   "queries": [
+    "남성해운",
+    "고려해운",
+    "장금상선",
+    "흥아라인",
+    "동영해운",
+    "천경해운",
+    "팬오션",
+    "HMM 해운",
+    "SK해운",
+    "에이치라인해운"
+   ],
+   "require": [
+    "남성해운",
+    "고려해운",
+    "장금상선",
+    "흥아",
+    "동영해운",
+    "천경해운",
+    "팬오션",
+    "HMM",
+    "SK해운",
+    "에이치라인"
+   ],
+   "per_keyword_max": 2
   }
- ]
+ ],
+ "priority_sources": [
+  "해사신문",
+  "코리아쉬핑가제트",
+  "쉬핑가제트",
+  "해양한국",
+  "쉬핑뉴스넷",
+  "해운신문",
+  "현대해양",
+  "카고뉴스",
+  "물류신문",
+  "Splash247",
+  "gCaptain",
+  "Lloyd's List",
+  "TradeWinds",
+  "Hellenic Shipping News",
+  "Seatrade Maritime",
+  "Safety4Sea",
+  "Offshore Energy",
+  "Container News",
+  "Shipping Telegraph",
+  "Riviera"
+ ],
+ "market": [
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/유로",
+   "symbol": "EURKRW=X",
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/100엔",
+   "symbol": "JPYKRW=X",
+   "mult": 100,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "브렌트유",
+   "symbol": "BZ=F",
+   "fmt": "{:,.2f}",
+   "unit": "$"
+  }
+ ],
+ "deadlines": [
+  {
+   "date": "2027-01-01",
+   "name": "2027년 선원 최저임금 적용",
+   "note": "월 279만4250원(3.7%↑)"
+  },
+  {
+   "date": "2027-01-31",
+   "name": "FuelEU Maritime 2026년 보고서 검증기관 제출",
+   "note": "(EU)"
+  },
+  {
+   "date": "2027-03-31",
+   "name": "IMO DCS·EU MRV 2026년 배출 보고 제출",
+   "note": "(IMO/EU)"
+  },
+  {
+   "date": "2027-06-30",
+   "name": "FuelEU 적합증서(DoC) 선상 비치",
+   "note": "(EU)"
+  },
+  {
+   "date": "2027-09-30",
+   "name": "EU ETS 2026년 배출량 100% 배출권 제출",
+   "note": "(EU, 2025년분은 70%)"
+  },
+  {
+   "date": "2030-01-01",
+   "name": "FuelEU 온실가스 집약도 감축 2% → 6%",
+   "note": "(EU)"
+  }
+ ],
+ "per_source_max": 4
 }

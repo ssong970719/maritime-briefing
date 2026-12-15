@@ -58,10 +58,14 @@ def fetch_bodies(d):
     return bodies
 
 
+def needs_work(it, sec):
+    return not it.get("summary") or (sec.get("lang") == "en" and not it.get("title_ko"))
+
+
 def section_prompt(s, bodies):
     parts = []
     for n, it in enumerate(s["items"], 1):
-        if it.get("summary"):
+        if not needs_work(it, s):
             continue
         body = bodies.get(id(it), "")
         if len(body) < 150:
@@ -74,10 +78,10 @@ def section_prompt(s, bodies):
 
 각 기사를 한국어 2~3문장(합쳐서 150자 안팎)으로 요약한다. 누가·무엇을·숫자·영향을 중심으로 쓰고,
 본문에 없는 내용은 지어내지 않는다. 본문을 가져오지 못한 기사는 요약을 빈 문자열로 둔다.
-영어 기사도 한국어로 요약한다.
+영어 기사도 한국어로 요약한다.{' 또한 모든 기사의 영어 제목을 자연스러운 한국어 제목으로 번역해 title_ko 에 넣는다(본문이 없어도 번역).' if s.get('lang') == 'en' else ''}
 
 반드시 아래 JSON 하나만 출력한다(설명·코드블록 없이):
-{{"articles": [{{"n": 1, "summary": "..."}}]}}"""
+{{"articles": [{{"n": 1, "summary": "..."{', "title_ko": "..."' if s.get('lang') == 'en' else ''}}}]}}"""
 
 
 def overview_prompt(d):
@@ -98,15 +102,58 @@ def overview_prompt(d):
 2. 각 분야마다 기사들을 주제별로 묶어 핵심을 2~4개 항목으로 정리한다. 항목마다 한 문장(80자 이내), 근거 기사 번호를 refs 에 넣는다.
 3. 목록에 없는 사실·수치는 지어내지 않는다. 해운과 관계없는 기사는 무시한다.
 4. 마지막에 "실무 체크포인트"로 선박관리 실무자가 눈여겨볼 점 2~3개를 쓴다.
+5. 기사 요약에 해운 운임 지수(BDI, SCFI, KCCI, CCFI, WCI 등)의 최신 수치가 나오면 indices 에 넣는다(최대 4개).
+   value 는 수치, change 는 기사에 나온 변동(없으면 빈 문자열), note 는 "12/12 발표" 같은 기준일(없으면 빈 문자열).
+   기사에 수치가 없으면 indices 는 빈 배열로 둔다. 절대 추정하지 않는다.
 
 반드시 아래 JSON 하나만 출력한다(설명·코드블록 없이):
-{{"headline": "...", "sections": [{{"name": "분야 이름", "points": [{{"text": "...", "refs": [1, 3]}}]}}], "checkpoints": ["...", "..."]}}
+{{"headline": "...", "sections": [{{"name": "분야 이름", "points": [{{"text": "...", "refs": [1, 3]}}]}}], "checkpoints": ["...", "..."], "indices": [{{"name": "KCCI", "value": "4,256", "change": "-0.93%", "note": "12/15 발표"}}]}}
 분야 이름은 다음 중 하나와 정확히 같게: {json.dumps(names, ensure_ascii=False)}
 """
 
 
+def weekly():
+    """최근 7일 archive 의 종합 정리로 주간 요약을 만든다 → archive/weekly/<연도-W주>.json"""
+    from datetime import date, timedelta
+    days = sorted(ARCHIVE.glob("2*.json"))[-7:]
+    if not days:
+        return
+    lines = []
+    for f in days:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        sm = d.get("summary") or {}
+        lines.append(f"\n## {d['date']}: {sm.get('headline', '')}")
+        for x in sm.get("sections", []):
+            for p in x.get("points", []):
+                lines.append(f"- [{x.get('name')}] {p.get('text', '')}")
+    last = date.fromisoformat(days[-1].stem)
+    iso = last.isocalendar()
+    wk = f"{iso[0]}-W{iso[1]:02d}"
+    names = [s["name"] for s in json.loads(days[-1].read_text(encoding="utf-8"))["sections"]]
+    prompt = f"""너는 한국 선박관리회사 실무자를 위한 주간 해운 브리핑 편집자다.
+아래는 최근 며칠 동안의 일일 브리핑 정리다.
+{chr(10).join(lines)}
+
+할 일: 한 주 흐름을 한 문장(70자 이내) headline 으로, 분야별로 이번 주 핵심 2~4개(한 문장씩, 같은 이야기는 합쳐서 흐름으로)를 쓴다.
+다음 주에 지켜볼 점 2~3개를 next_week 에 쓴다. 목록에 없는 사실은 지어내지 않는다.
+반드시 아래 JSON 하나만 출력한다:
+{{"headline": "...", "sections": [{{"name": "분야 이름", "points": ["...", "..."]}}], "next_week": ["..."]}}
+분야 이름은 다음 중에서: {json.dumps(names, ensure_ascii=False)}"""
+    w = run_claude(prompt)
+    w.update({"week": f"{iso[0]}년 {iso[1]}주차", "from": days[0].stem, "to": days[-1].stem})
+    (ARCHIVE / "weekly").mkdir(exist_ok=True)
+    (ARCHIVE / "weekly" / f"{wk}.json").write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"  주간 요약 완료: {wk}")
+
+
 def main():
-    files = sorted(ARCHIVE.glob("*.json"))
+    if "--weekly" in sys.argv:
+        try:
+            weekly()
+        except Exception as e:
+            print(f"  ! 주간 요약 실패: {e}", file=sys.stderr)
+        return
+    files = sorted(ARCHIVE.glob("2*.json"))
     if len(sys.argv) > 1:
         files = [ARCHIVE / f"{sys.argv[1]}.json"]
     f = files[-1]
@@ -115,7 +162,8 @@ def main():
     bodies = fetch_bodies(d)
 
     def do_section(s):
-        if all(it.get("summary") or len(bodies.get(id(it), "")) < 150 for it in s["items"]):
+        if all(not needs_work(it, s) or (len(bodies.get(id(it), "")) < 150 and s.get("lang") != "en")
+               for it in s["items"]):
             return s["name"], None
         try:
             return s["name"], run_claude(section_prompt(s, bodies))
@@ -133,8 +181,11 @@ def main():
             for a in res.get("articles", []):
                 n = a.get("n")
                 if isinstance(n, int) and 1 <= n <= len(s["items"]):
-                    if not s["items"][n - 1].get("summary"):
-                        s["items"][n - 1]["summary"] = (a.get("summary") or "").strip()
+                    it = s["items"][n - 1]
+                    if not it.get("summary"):
+                        it["summary"] = (a.get("summary") or "").strip()
+                    if a.get("title_ko") and not it.get("title_ko"):
+                        it["title_ko"] = a["title_ko"].strip()
             print(f"  {s['name']}: 기사 요약 완료")
     f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 

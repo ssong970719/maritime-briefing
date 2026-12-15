@@ -74,7 +74,8 @@ def collect():
                 pool += fetch_rss(q, sec.get("lang", "ko"))
             except Exception as e:
                 print(f"  ! {sec['name']} / {q}: {e}", file=sys.stderr)
-        pool.sort(key=lambda x: x["time"], reverse=True)
+        pri = [norm(x) for x in CONFIG.get("priority_sources", [])]
+        pool.sort(key=lambda x: (any(p and p in norm(x["source"]) for p in pri), x["time"]), reverse=True)
         picked = []
         for it in pool:
             if datetime.fromisoformat(it["time"]) < cutoff:
@@ -86,14 +87,43 @@ def collect():
                 continue
             if any(similar(it["title"], s) for s in seen):
                 continue
+            if sum(x["source"] == it["source"] for x in picked) >= CONFIG.get("per_source_max", 4):
+                continue
+            kmax = sec.get("per_keyword_max")
+            if kmax and req:
+                hit = [k for k in req if k.lower() in it["title"].lower()]
+                if hit and all(sum(k.lower() in x["title"].lower() for x in picked) >= kmax for k in hit):
+                    continue
             seen.append(it["title"])
             picked.append(it)
             if len(picked) >= sec.get("max", 6):
                 break
         print(f"  {sec['name']}: {len(pool)}건 중 {len(picked)}건")
-        sections.append({"name": sec["name"], "icon": sec.get("icon", ""), "items": picked})
+        picked.sort(key=lambda x: (any(p and p in norm(x["source"]) for p in pri), x["time"]), reverse=True)
+        sections.append({"name": sec["name"], "icon": sec.get("icon", ""), "lang": sec.get("lang", "ko"),
+                         "items": picked})
     return {"date": now.strftime("%Y-%m-%d"), "generated": now.isoformat(timespec="minutes"),
-            "sections": sections}
+            "market": fetch_market(), "sections": sections}
+
+
+def fetch_market():
+    """야후 금융 무료 시세(키 불필요). 실패한 항목은 빠진다."""
+    out = []
+    for m in CONFIG.get("market", []):
+        try:
+            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(m['symbol'])}?range=10d&interval=1d"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                res = json.load(r)["chart"]["result"][0]
+            closes = [c for c in res["indicators"]["quote"][0]["close"] if c]
+            now_v = res["meta"].get("regularMarketPrice") or closes[-1]
+            prev = closes[-2] if len(closes) >= 2 else None
+            k = m.get("mult", 1)
+            out.append({"name": m["name"], "value": now_v * k, "prev": prev * k if prev else None,
+                        "fmt": m.get("fmt", "{:,.2f}"), "unit": m.get("unit", "")})
+        except Exception as e:
+            print(f"  ! 시세 {m['name']}: {e}", file=sys.stderr)
+    return out
 
 
 CSS = """
@@ -122,6 +152,14 @@ footer{font-size:12px;color:var(--sub);text-align:center;margin-top:24px}
 details{margin-top:4px}details summary{display:inline-block;cursor:pointer;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:1px 8px;list-style:none}
 details summary::-webkit-details-marker{display:none}details[open] summary{background:var(--soft)}
 details p{margin:6px 0 2px;padding:10px 12px;background:var(--soft);border-radius:8px;font-size:14px;line-height:1.6}
+.mkt{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+.mkt div{flex:1 1 140px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.mkt b{display:block;font-size:12px;color:var(--sub);font-weight:400}.mkt span{font-size:18px;font-weight:700}
+.mkt i{font-style:normal;font-size:12px;margin-left:6px}.up{color:#d32f2f}.dn{color:#1565c0}
+.mkt small{display:block;font-size:11px;color:var(--sub)}
+.dd{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--line)}.dd:last-child{border:0}
+.dd b{flex:0 0 64px;color:var(--accent)}.dd .m{display:inline}
+.orig{display:block;font-size:12px;color:var(--sub);font-weight:400}
 .arch a{display:inline-block;margin:4px 10px 4px 0;color:var(--accent)}
 """
 
@@ -142,8 +180,11 @@ def frame(d, active, inner, root):
     tabs = [f'<a href="index.html" class="{"on" if active == "all" else ""}">📰 종합</a>']
     for i, s in enumerate(d["sections"]):
         tabs.append(f'<a href="s{i}.html" class="{"on" if active == i else ""}">{s["icon"]} {e(s["name"])}</a>')
+    tabs.append(f'<a href="{root}weekly.html" class="{"on" if active == "weekly" else ""}">🗓 주간 요약</a>')
     tabs.append(f'<a href="{root}archive.html">🗂 지난 브리핑</a>')
-    title = "종합" if active == "all" else d["sections"][active]["name"]
+    title = {"all": "종합", "weekly": "주간 요약"}.get(active) if not isinstance(active, int) else d["sections"][active]["name"]
+    if active != "weekly":
+        inner = market_html(d) + inner
     return page(f"{title} · {CONFIG['title']} {d['date']}", f"""<header><div class="k">DAILY MARITIME BRIEFING</div>
 <h1>{e(CONFIG['title'])}</h1><div class="d">{dt.strftime('%Y년 %m월 %d일')} · {dt.strftime('%H:%M')} 갱신</div></header>
 <nav class="tabs"><div class="in">{''.join(tabs)}</div></nav><div class="wrap">{inner}
@@ -154,11 +195,43 @@ def article_list(items):
     if not items:
         return '<p class="empty">최근 기사가 없습니다.</p>'
     return "<ol>" + "".join(
-        f'<li><a href="{e(it["link"])}" target="_blank" rel="noopener">{e(it["title"])}</a>'
+        f'<li><a href="{e(it["link"])}" target="_blank" rel="noopener">{e(it.get("title_ko") or it["title"])}</a>'
+        + (f'<span class="orig">{e(it["title"])}</span>' if it.get("title_ko") else "") +
         f'<span class="m">{e(it["source"])} · {datetime.fromisoformat(it["time"]).strftime("%m/%d %H:%M")}</span>'
         + (f'<details><summary>요약 보기</summary><p>{e(it["summary"])}</p></details>' if it.get("summary") else "")
         + '</li>'
         for it in items) + "</ol>"
+
+
+def arrow(v, prev, fmt):
+    if prev is None or prev == 0:
+        return ""
+    ch = v - prev
+    pct = ch / prev * 100
+    cls = "up" if ch > 0 else "dn" if ch < 0 else ""
+    sign = "▲" if ch > 0 else "▼" if ch < 0 else "-"
+    return f'<i class="{cls}">{sign} {fmt.format(abs(ch))} ({pct:+.2f}%)</i>'
+
+
+def market_html(d):
+    cells = [f'<div><b>{e(m["name"])}</b><span>{m["fmt"].format(m["value"])}{e(m["unit"])}</span>'
+             f'{arrow(m["value"], m["prev"], m["fmt"])}</div>' for m in d.get("market", [])]
+    for x in (d.get("summary") or {}).get("indices", [])[:4]:
+        cells.append(f'<div><b>{e(x.get("name", ""))}</b><span>{e(x.get("value", ""))}</span>'
+                     f'<i>{e(x.get("change", ""))}</i><small>기사 기준 · {e(x.get("note", ""))}</small></div>')
+    return f'<div class="mkt">{"".join(cells)}</div>' if cells else ""
+
+
+def deadlines_html(d):
+    today = datetime.fromisoformat(d["generated"]).date()
+    rows = []
+    for x in sorted(CONFIG.get("deadlines", []), key=lambda x: x["date"]):
+        dd = (datetime.fromisoformat(x["date"]).date() - today).days
+        if dd < 0 or len(rows) >= 6:
+            continue
+        rows.append(f'<div class="dd"><b>{"D-DAY" if dd == 0 else f"D-{dd}"}</b><div>{e(x["name"])}'
+                    f'<span class="m"> · {e(x["date"])} {e(x.get("note", ""))}</span></div></div>')
+    return f'<section><h2>⏰ 규제·제도 일정</h2>{"".join(rows)}</section>' if rows else ""
 
 
 def summary_map(d):
@@ -200,7 +273,28 @@ def render_overview(d, root):
     if summ.get("checkpoints"):
         out.append('<section><h2>✅ 실무 체크포인트</h2><ul class="pts">' +
                    "".join(f"<li>{e(c)}</li>" for c in summ["checkpoints"]) + "</ul></section>")
+    out.append(deadlines_html(d))
     return frame(d, "all", "".join(out), root)
+
+
+def render_weekly(latest_d):
+    weeks = sorted((ARCHIVE / "weekly").glob("*.json"), reverse=True) if (ARCHIVE / "weekly").exists() else []
+    if not weeks:
+        return frame(latest_d, "weekly", '<p class="note">주간 요약은 매주 금요일에 만들어집니다.</p>', "")
+    out = []
+    for n, f in enumerate(weeks[:12]):
+        w = json.loads(f.read_text(encoding="utf-8"))
+        secs = "".join(f'<h3 style="font-size:15px;margin:14px 0 4px">{e(x.get("name", ""))}</h3><ul class="pts">' +
+                       "".join(f"<li>{e(p)}</li>" for p in x.get("points", [])) + "</ul>" for x in w.get("sections", []))
+        chk = ('<h3 style="font-size:15px;margin:14px 0 4px">✅ 다음 주 체크포인트</h3><ul class="pts">' +
+               "".join(f"<li>{e(c)}</li>" for c in w.get("next_week", [])) + "</ul>") if w.get("next_week") else ""
+        body = f'<p style="font-weight:700;margin:0 0 6px">{e(w.get("headline", ""))}</p>{secs}{chk}'
+        label = f'{e(w.get("week", f.stem))} ({e(w.get("from", ""))} ~ {e(w.get("to", ""))})'
+        if n == 0:
+            out.append(f'<section class="lead sum"><h2>🗓 {label}</h2>{body}</section>')
+        else:
+            out.append(f'<section><details><summary>{label}</summary>{body}</details></section>')
+    return frame(latest_d, "weekly", "".join(out), "")
 
 
 def write_day(d, folder, root):
@@ -212,7 +306,7 @@ def write_day(d, folder, root):
 
 def build():
     PUBLIC.mkdir(exist_ok=True)
-    days = sorted(ARCHIVE.glob("*.json"), reverse=True)[: CONFIG.get("keep_days", 60)]
+    days = sorted(ARCHIVE.glob("2*.json"), reverse=True)[: CONFIG.get("keep_days", 60)]
     if not days:
         sys.exit("archive 가 비어 있습니다")
     for n, f in enumerate(days):
@@ -224,6 +318,8 @@ def build():
     body = f"""<header><div class="k">ARCHIVE</div><h1>지난 브리핑</h1></header>
 <div class="wrap"><p><a href="index.html">← 오늘 브리핑</a></p><section class="arch">{links}</section></div>"""
     (PUBLIC / "archive.html").write_text(page("지난 브리핑", body), encoding="utf-8")
+    latest = json.loads(days[0].read_text(encoding="utf-8"))
+    (PUBLIC / "weekly.html").write_text(render_weekly(latest), encoding="utf-8")
     print(f"페이지 생성: {len(days)}일치 → {PUBLIC}")
 
 
