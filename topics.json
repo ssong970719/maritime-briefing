@@ -1,0 +1,158 @@
+{
+ "title": "오늘의 해운 브리핑",
+ "hours": 36,
+ "keep_days": 60,
+ "exclude_sources": [
+  "Vietnam.vn"
+ ],
+ "sections": [
+  {
+   "name": "해운 시황·운임",
+   "icon": "📈",
+   "lang": "ko",
+   "max": 6,
+   "queries": [
+    "해운 운임",
+    "BDI 벌크선",
+    "SCFI 컨테이너 운임",
+    "탱커 운임"
+   ],
+   "require": [
+    "운임",
+    "해운",
+    "선사",
+    "HMM",
+    "벌크",
+    "컨테이너",
+    "탱커",
+    "유조선",
+    "BDI",
+    "SCFI",
+    "물동량",
+    "용선"
+   ]
+  },
+  {
+   "name": "선박관리·안전·선원",
+   "icon": "⚓",
+   "lang": "ko",
+   "max": 6,
+   "queries": [
+    "선박관리",
+    "해양사고 선박",
+    "선원 해운",
+    "항만국통제 PSC"
+   ],
+   "require": [
+    "선박",
+    "선원",
+    "해양사고",
+    "선장",
+    "PSC",
+    "항만국",
+    "좌초",
+    "충돌",
+    "침몰",
+    "화재",
+    "해기사",
+    "승선",
+    "예인"
+   ]
+  },
+  {
+   "name": "규제·환경(IMO)",
+   "icon": "🌱",
+   "lang": "ko",
+   "max": 5,
+   "queries": [
+    "IMO 해운 규제",
+    "해운 탄소 배출",
+    "선박 친환경 연료"
+   ],
+   "require": [
+    "IMO",
+    "선박",
+    "해운",
+    "탄소",
+    "배출",
+    "연료",
+    "LNG",
+    "암모니아",
+    "메탄올",
+    "ETS",
+    "CII",
+    "EEXI",
+    "탈탄소",
+    "OCCS"
+   ]
+  },
+  {
+   "name": "항만·물류",
+   "icon": "🏗️",
+   "lang": "ko",
+   "max": 5,
+   "queries": [
+    "부산항",
+    "인천항",
+    "항만 물류"
+   ],
+   "require": [
+    "항",
+    "물류",
+    "터미널",
+    "컨테이너",
+    "부두",
+    "선석"
+   ]
+  },
+  {
+   "name": "조선·선박금융",
+   "icon": "🚢",
+   "lang": "ko",
+   "max": 5,
+   "queries": [
+    "조선 수주",
+    "선박금융",
+    "신조선 발주"
+   ],
+   "require": [
+    "조선",
+    "선박",
+    "발주",
+    "신조",
+    "MRO",
+    "선대",
+    "LNG선",
+    "컨테이너선",
+    "중공업",
+    "해양",
+    "선박금융"
+   ]
+  },
+  {
+   "name": "Global Shipping",
+   "icon": "🌏",
+   "lang": "en",
+   "max": 6,
+   "queries": [
+    "shipping freight rates",
+    "ship management",
+    "IMO shipping regulation",
+    "tanker market"
+   ],
+   "require": [
+    "ship",
+    "freight",
+    "tanker",
+    "vessel",
+    "IMO",
+    "port",
+    "container",
+    "bulk",
+    "capesize",
+    "maritime",
+    "charter"
+   ]
+  }
+ ]
+}
