@@ -129,7 +129,7 @@ def fetch_market():
 CSS = """
 :root{--bg:#f4f6f9;--card:#fff;--ink:#1d2433;--sub:#5b6577;--line:#e3e8ef;--brand:#0f2c59;--accent:#1e88e5;--soft:#eef5fd}
 @media (prefers-color-scheme:dark){:root{--bg:#10141b;--card:#171c25;--ink:#e6eaf0;--sub:#9aa5b5;--line:#2a3140;--brand:#0b1f40;--accent:#64b5f6;--soft:#1a2535}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;line-height:1.6}
+html{overflow-y:scroll;scrollbar-gutter:stable}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;line-height:1.6}
 .wrap{max-width:780px;margin:0 auto;padding:0 16px 40px}
 header{position:relative;background:var(--brand);color:#fff;padding:26px 16px 22px;text-align:center}
 .calbtn{position:absolute;top:12px;right:12px;color:#fff;text-decoration:none;font-size:13px;border:1px solid rgba(255,255,255,.45);border-radius:8px;padding:5px 10px;background:rgba(255,255,255,.08)}
@@ -168,8 +168,9 @@ footer{font-size:12px;color:var(--sub);text-align:center;margin-top:24px}
 details{margin-top:4px}details summary{display:inline-block;cursor:pointer;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:1px 8px;list-style:none}
 details summary::-webkit-details-marker{display:none}details[open] summary{background:var(--soft)}
 details p{margin:6px 0 2px;padding:10px 12px;background:var(--soft);border-radius:8px;font-size:14px;line-height:1.6}
-.mkt{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
-.mkt div{flex:1 1 140px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.mkt{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 4px}
+@media (max-width:600px){.mkt{grid-template-columns:repeat(2,1fr)}}
+.mkt div{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .mkt b{display:block;font-size:12px;color:var(--sub);font-weight:400}.mkt span{font-size:18px;font-weight:700}
 .mkt i{font-style:normal;font-size:12px;margin-left:6px}.up{color:#d32f2f}.dn{color:#1565c0}
 .mkt small{display:block;font-size:11px;color:var(--sub)}
