@@ -10,7 +10,7 @@
    "name": "해운 시황·운임",
    "icon": "📈",
    "lang": "ko",
-   "max": 6,
+   "max": 10,
    "queries": [
     "해운 운임",
     "BDI 벌크선",
@@ -36,7 +36,7 @@
    "name": "선박관리·안전·선원",
    "icon": "⚓",
    "lang": "ko",
-   "max": 6,
+   "max": 10,
    "queries": [
     "선박관리",
     "해양사고 선박",
@@ -63,7 +63,7 @@
    "name": "규제·환경(IMO)",
    "icon": "🌱",
    "lang": "ko",
-   "max": 5,
+   "max": 10,
    "queries": [
     "IMO 해운 규제",
     "해운 탄소 배출",
@@ -90,7 +90,7 @@
    "name": "항만·물류",
    "icon": "🏗️",
    "lang": "ko",
-   "max": 5,
+   "max": 10,
    "queries": [
     "부산항",
     "인천항",
@@ -109,7 +109,7 @@
    "name": "조선·선박금융",
    "icon": "🚢",
    "lang": "ko",
-   "max": 5,
+   "max": 10,
    "queries": [
     "조선 수주",
     "선박금융",
@@ -133,7 +133,7 @@
    "name": "Global Shipping",
    "icon": "🌏",
    "lang": "en",
-   "max": 6,
+   "max": 10,
    "queries": [
     "shipping freight rates",
     "ship management",
