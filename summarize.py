@@ -1,44 +1,28 @@
-"""archive/<날짜>.json 의 기사 제목들을 Claude 에게 보내 분야별 정리(종합)를 붙인다.
+"""archive/<날짜>.json 에 AI 정리를 붙인다.
 
-python summarize.py              → 가장 최근 archive 파일에 "summary" 추가
-python summarize.py 2026-12-15   → 그 날짜 파일에 추가
+1) 기사마다 실제 주소를 찾아 본문을 가져온다(article.py).
+2) 분야별로 Claude 에게 본문을 보내 기사별 2~3문장 요약을 받는다 → item["summary"].
+3) 기사 제목 + 기사별 요약으로 종합 정리를 받는다 → d["summary"].
+
+python summarize.py              → 가장 최근 archive 파일
+python summarize.py 2026-12-15   → 그 날짜 파일
 
 claude CLI(Claude Code)를 사용한다. GitHub Actions 에서는 CLAUDE_CODE_OAUTH_TOKEN
-또는 ANTHROPIC_API_KEY 비밀값이 있어야 하며, 없거나 실패하면 정리 없이 넘어간다.
+또는 ANTHROPIC_API_KEY 비밀값이 있어야 하며, 없거나 실패하면 그 단계만 건너뛴다.
+본문은 요약에만 쓰고 저장하지 않는다(저작권).
 """
 import json
 import re
 import shutil
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+from article import fetch_article
 
 ROOT = Path(__file__).resolve().parent
 ARCHIVE = ROOT / "archive"
-
-
-def make_prompt(d):
-    lines = []
-    for s in d["sections"]:
-        lines.append(f"\n[{s['name']}]")
-        for i, it in enumerate(s["items"], 1):
-            lines.append(f"{i}. {it['title']} ({it['source']})")
-    names = [s["name"] for s in d["sections"]]
-    return f"""너는 한국 해운회사(선박관리회사) 실무자를 위한 아침 뉴스 브리핑 편집자다.
-아래는 {d['date']} 기준 최근 기사 제목 목록이다(분야별, 번호는 분야 안의 순번).
-
-{chr(10).join(lines)}
-
-할 일:
-1. 오늘 전체 흐름을 한 문장(60자 이내)으로 쓴다.
-2. 각 분야마다 기사들을 주제별로 묶어 핵심을 2~4개 항목으로 정리한다. 항목마다 한 문장(80자 이내), 근거 기사 번호를 refs 에 넣는다.
-3. 제목에 없는 사실·수치는 지어내지 않는다. 해운과 관계없는 기사는 무시한다. 영어 기사도 한국어로 정리한다.
-4. 마지막에 "실무 체크포인트"로 선박관리 실무자가 눈여겨볼 점 2~3개를 쓴다(제목 근거 범위 안에서).
-
-반드시 아래 JSON 하나만 출력한다(설명·코드블록 없이):
-{{"headline": "...", "sections": [{{"name": "분야 이름", "points": [{{"text": "...", "refs": [1, 3]}}]}}], "checkpoints": ["...", "..."]}}
-분야 이름은 다음 중 하나와 정확히 같게: {json.dumps(names, ensure_ascii=False)}
-"""
 
 
 def run_claude(prompt):
@@ -46,7 +30,7 @@ def run_claude(prompt):
     if not exe:
         raise RuntimeError("claude CLI 없음")
     r = subprocess.run([exe, "-p", "--model", "sonnet", "--output-format", "text"],
-                       input=prompt, capture_output=True, text=True, encoding="utf-8", timeout=600)
+                       input=prompt, capture_output=True, text=True, encoding="utf-8", timeout=900)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.strip()[:500] or r.stdout.strip()[:500])
     m = re.search(r"\{.*\}", r.stdout, re.S)
@@ -55,18 +39,111 @@ def run_claude(prompt):
     return json.loads(m.group(0))
 
 
+def fetch_bodies(d):
+    items = [it for s in d["sections"] for it in s["items"]]
+    todo = [it for it in items if not it.get("summary")]
+
+    def work(it):
+        url, body = fetch_article(it["link"])
+        return it, url, body
+
+    bodies = {}
+    with ThreadPoolExecutor(3) as ex:
+        for it, url, body in ex.map(work, todo):
+            if url:
+                it["link"] = url  # 언론사 원문으로 바로 연결
+            bodies[id(it)] = body
+    ok = sum(1 for b in bodies.values() if len(b) >= 150)
+    print(f"  본문 확보 {ok}/{len(todo)}건")
+    return bodies
+
+
+def section_prompt(s, bodies):
+    parts = []
+    for n, it in enumerate(s["items"], 1):
+        if it.get("summary"):
+            continue
+        body = bodies.get(id(it), "")
+        if len(body) < 150:
+            body = "(본문을 가져오지 못함)"
+        parts.append(f"### {n}. {it['title']} ({it['source']})\n{body}")
+    return f"""너는 한국 해운회사(선박관리회사) 실무자를 위한 뉴스 편집자다.
+아래는 '{s['name']}' 분야 기사들의 제목과 본문 일부다.
+
+{chr(10).join(parts)}
+
+각 기사를 한국어 2~3문장(합쳐서 150자 안팎)으로 요약한다. 누가·무엇을·숫자·영향을 중심으로 쓰고,
+본문에 없는 내용은 지어내지 않는다. 본문을 가져오지 못한 기사는 요약을 빈 문자열로 둔다.
+영어 기사도 한국어로 요약한다.
+
+반드시 아래 JSON 하나만 출력한다(설명·코드블록 없이):
+{{"articles": [{{"n": 1, "summary": "..."}}]}}"""
+
+
+def overview_prompt(d):
+    lines = []
+    for s in d["sections"]:
+        lines.append(f"\n[{s['name']}]")
+        for i, it in enumerate(s["items"], 1):
+            sm = it.get("summary") or ""
+            lines.append(f"{i}. {it['title']} ({it['source']})" + (f" — {sm}" if sm else ""))
+    names = [s["name"] for s in d["sections"]]
+    return f"""너는 한국 해운회사(선박관리회사) 실무자를 위한 아침 뉴스 브리핑 편집자다.
+아래는 {d['date']} 기준 최근 기사 목록이다(분야별, 번호는 분야 안의 순번, — 뒤는 기사 요약).
+
+{chr(10).join(lines)}
+
+할 일:
+1. 오늘 전체 흐름을 한 문장(60자 이내)으로 쓴다.
+2. 각 분야마다 기사들을 주제별로 묶어 핵심을 2~4개 항목으로 정리한다. 항목마다 한 문장(80자 이내), 근거 기사 번호를 refs 에 넣는다.
+3. 목록에 없는 사실·수치는 지어내지 않는다. 해운과 관계없는 기사는 무시한다.
+4. 마지막에 "실무 체크포인트"로 선박관리 실무자가 눈여겨볼 점 2~3개를 쓴다.
+
+반드시 아래 JSON 하나만 출력한다(설명·코드블록 없이):
+{{"headline": "...", "sections": [{{"name": "분야 이름", "points": [{{"text": "...", "refs": [1, 3]}}]}}], "checkpoints": ["...", "..."]}}
+분야 이름은 다음 중 하나와 정확히 같게: {json.dumps(names, ensure_ascii=False)}
+"""
+
+
 def main():
     files = sorted(ARCHIVE.glob("*.json"))
     if len(sys.argv) > 1:
         files = [ARCHIVE / f"{sys.argv[1]}.json"]
     f = files[-1]
     d = json.loads(f.read_text(encoding="utf-8"))
+
+    bodies = fetch_bodies(d)
+
+    def do_section(s):
+        if all(it.get("summary") or len(bodies.get(id(it), "")) < 150 for it in s["items"]):
+            return s["name"], None
+        try:
+            return s["name"], run_claude(section_prompt(s, bodies))
+        except Exception as e:
+            return s["name"], e
+
+    with ThreadPoolExecutor(3) as ex:
+        results = dict(ex.map(do_section, d["sections"]))
+    for s in d["sections"]:
+        res = results.get(s["name"])
+        if isinstance(res, Exception):
+            print(f"  ! {s['name']} 기사 요약 실패: {res}", file=sys.stderr)
+            continue
+        if res:
+            for a in res.get("articles", []):
+                n = a.get("n")
+                if isinstance(n, int) and 1 <= n <= len(s["items"]):
+                    if not s["items"][n - 1].get("summary"):
+                        s["items"][n - 1]["summary"] = (a.get("summary") or "").strip()
+            print(f"  {s['name']}: 기사 요약 완료")
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+
     try:
-        d["summary"] = run_claude(make_prompt(d))
-        f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"정리 완료: {f.name}")
+        d["summary"] = run_claude(overview_prompt(d))
+        print("  종합 정리 완료")
     except Exception as e:
-        print(f"! 정리 실패(정리 없이 진행): {e}", file=sys.stderr)
+        print(f"  ! 종합 정리 실패(정리 없이 진행): {e}", file=sys.stderr)
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

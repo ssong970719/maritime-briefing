@@ -119,6 +119,9 @@ ol{margin:0;padding-left:22px}ol li{margin:9px 0}
 ol li a{color:var(--ink);text-decoration:none;font-weight:600}ol li a:hover{color:var(--accent);text-decoration:underline}
 .m{display:block;font-size:12px;color:var(--sub)}.empty,.note{color:var(--sub);font-size:13px;font-weight:400}
 footer{font-size:12px;color:var(--sub);text-align:center;margin-top:24px}
+details{margin-top:4px}details summary{display:inline-block;cursor:pointer;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:1px 8px;list-style:none}
+details summary::-webkit-details-marker{display:none}details[open] summary{background:var(--soft)}
+details p{margin:6px 0 2px;padding:10px 12px;background:var(--soft);border-radius:8px;font-size:14px;line-height:1.6}
 .arch a{display:inline-block;margin:4px 10px 4px 0;color:var(--accent)}
 """
 
@@ -152,7 +155,9 @@ def article_list(items):
         return '<p class="empty">최근 기사가 없습니다.</p>'
     return "<ol>" + "".join(
         f'<li><a href="{e(it["link"])}" target="_blank" rel="noopener">{e(it["title"])}</a>'
-        f'<span class="m">{e(it["source"])} · {datetime.fromisoformat(it["time"]).strftime("%m/%d %H:%M")}</span></li>'
+        f'<span class="m">{e(it["source"])} · {datetime.fromisoformat(it["time"]).strftime("%m/%d %H:%M")}</span>'
+        + (f'<details><summary>요약 보기</summary><p>{e(it["summary"])}</p></details>' if it.get("summary") else "")
+        + '</li>'
         for it in items) + "</ol>"
 
 
