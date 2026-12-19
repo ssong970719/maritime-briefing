@@ -1,0 +1,746 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T12:57+09:00",
+ "market": [
+  {
+   "name": "원/달러",
+   "value": 1347.0,
+   "prev": 1338.800048828125,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/유로",
+   "value": 1432.9,
+   "prev": 1444.2099609375,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/100엔",
+   "value": 828.5,
+   "prev": 834.3914985656738,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "브렌트유",
+   "value": 88.23,
+   "prev": 89.66000366210938,
+   "fmt": "{:,.2f}",
+   "unit": "$"
+  }
+ ],
+ "sections": [
+  {
+   "name": "해운 시황·운임",
+   "icon": "📈",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "“선복 공급 늘어도 불확실성 지속 탓 해상운임 급락 가능성 낮을 것”",
+     "source": "물류신문",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324155",
+     "time": "2026-12-18T15:28:09+09:00",
+     "summary": "KMI는 2027년 세계경제 성장률을 3.2%로 전망했다. 케이프선 순증 선복은 1,800만DWT(4.3%)로 부담이나 4분기 인도 집중으로 완화될 것으로 봤다. 컨테이너 시장은 항만 병목과 항만 처리능력 증가 둔화로 운임 대폭락 가능성이 낮다고 전망했다."
+    },
+    {
+     "title": "전문가들이 내다본 2027년 세계 해운시장, 기회와 위기는? ①",
+     "source": "물류신문",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324152",
+     "time": "2026-12-18T15:28:09+09:00",
+     "summary": "KMI가 11월 25일 제45회 세계해운전망 세미나를 열고 2027년 컨테이너·유조선·건화물선 시황을 발표했다. 올해 이란 전쟁과 호르무즈 통항 차질이 공급·운임·수요에 큰 영향을 줬다는 진단이 나왔다. 컨테이너 물동량은 인트라 아시아 4.3% 등 전체 약 4.1% 증가가 전망됐다."
+    },
+    {
+     "title": "VLCC 운임 급락…브라질~중국 항로 하루 20만달러 아래로",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153960",
+     "time": "2026-12-18T09:11:29+09:00",
+     "summary": "페트로브라스가 델타탱커스의 VLCC를 WS 218 수준에 브라질~중국 항로로 용선했고, 왕복 기준 TCE는 약 19만9천달러로 4개월 만에 20만달러 아래로 내려갔다. 발틱거래소 VLCC 스팟 평균 수익은 38만8천달러 미만으로 10월 최고치(약 93만8천달러) 대비 58.8% 하락했다."
+    },
+    {
+     "title": "VLCC 운임 한 달 새 26% 하락",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/mobile/article.html?no=32157",
+     "time": "2026-12-19T08:37:32+09:00",
+     "summary": "VLCC 운임이 10월 정점 이후 하락 중이다. 12월 초 TD3C는 WS 925로 10월 대비 26% 떨어졌고 TD22 일괄운임은 52% 하락했다. 공선 VLCC 증가와 원유 선적 감소가 원인이나 수준은 여전히 2025년 평균을 크게 웃돌아 침체로 단정하긴 어렵다."
+    },
+    {
+     "title": "'컨' 운임 인상 공세…아시아~유럽 운임 15% 급등",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/mobile/article.html?no=32154",
+     "time": "2026-12-19T07:41:01+09:00",
+     "summary": "드류리 WCI는 17일 FEU당 4,609달러로 주간 6% 올랐고, 상하이~로테르담은 4,869달러로 15% 상승했다. MSC와 CMA CGM은 1월 1일부터 아시아~북유럽 FAK를 7,000달러로 발표했다. 다만 51주차 예약률이 122%에서 76%로 낮아지는 등 수요 완화 신호도 있다."
+    },
+    {
+     "title": "골드만삭스, 분쟁 끝날 때까지 유조선 운임 고수준 전망",
+     "source": "토큰포스트",
+     "link": "https://www.tokenpost.kr/news/economy/457360",
+     "time": "2026-12-18T17:55:25+09:00",
+     "summary": ""
+    },
+    {
+     "title": "해상운임 4주 연속 상승…4년여 만에 3800선 돌파",
+     "source": "포쓰저널",
+     "link": "https://www.4th.kr/news/articleView.html?idxno=2124504",
+     "time": "2026-12-18T17:10:44+09:00",
+     "summary": "18일 SCFI는 전주 대비 97.28포인트(2.62%) 오른 3812.91로 4주 연속 상승하며 2022년 7월 이후 처음 3800선을 넘었다. 남미 노선이 TEU당 5,361달러로 15.2% 급등했고 미주 서안(6.0%)·동안(5.9%) 등 주요 노선도 모두 올랐다."
+    },
+    {
+     "title": "[설명] 해운담합 소송 선사들이 이겼다 기사 관련_(내일신문, 2.2)",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=331168&section=b_sec_1&page=2637",
+     "time": "2026-12-18T16:44:14+09:00",
+     "summary": "서울고법이 2월 1일 한국~동남아 항로 운임 담합에 공정위가 부과한 과징금 964억원 중 에버그린 관련 약 34억원만 취소했다. 23개 선사 중 19개사가 소송을 냈고 이 중 1개사 판결이어서, 900억원대 과징금이 모두 취소됐다는 보도는 사실이 아니라고 해명했다."
+    },
+    {
+     "title": "(동정) 조승환 장관, 해운물류분야 정책 토론회 주재",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=302150&section=&page=3564",
+     "time": "2026-12-18T16:24:55+09:00",
+     "summary": "조승환 해수부 장관이 2월 16일 부산 한국해양진흥공사에서 수출 확대를 위한 해운물류 지원 방안 토론회를 주재했다. 1월 무역적자는 126억9천만달러로 역대 최대였고 SCFI는 995포인트로 32개월 만에 1,000 아래로 떨어졌다. 공공기관의 수출 물류 애로 해소를 당부할 예정이다."
+    },
+    {
+     "title": "HMM, 항로 다변화 전략 성과…남북항로 매출 9개월 만에 예년 연간 실적 추월",
+     "source": "스트레이트뉴스",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318070",
+     "time": "2026-12-18T16:01:50+09:00",
+     "summary": "HMM의 올해 3분기 누적 남북항로 매출은 1조4,051억원으로 전년 대비 54.3% 늘어 최근 3개년 연간 실적을 9개월 만에 넘었다. 남미·호주 수요 증가와 운임 상승, 남미 서안 NW4 신규 서비스 개설이 기여했고 전체 매출 비중은 13.7%로 확대됐다."
+    }
+   ]
+  },
+  {
+   "name": "선박관리·안전·선원",
+   "icon": "⚓",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "PGSA \"최근 5개월간 승인 없이 통과한 선박…12월 31일까지 시정 조치하면 특별 심사\"",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154010",
+     "time": "2026-12-19T08:02:12+09:00",
+     "summary": "이란 PGSA가 최근 5개월간 승인 없이 호르무즈 해협을 통과한 선박이 2026년 12월 31일까지 위반 사항을 시정하면 심사·감면 시 특별히 고려하겠다고 밝혔다. PGSA는 14일 위반 명단에 22척을 추가해 총 294척으로 늘렸다. 이란 측 통항 승인권의 국제법적 효력은 논란이어서 IMO 안전정보와 제재 위험을 종합 검토해야 한다."
+    },
+    {
+     "title": "인천해사고·한국선급, 미래 해기사 양성 위해 교육협력 강화",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153984",
+     "time": "2026-12-18T11:38:55+09:00",
+     "summary": "인천해사고와 한국선급이 16일 해기교육 협력 및 인재 양성을 위한 MOU를 체결했다. 맞춤형 교육과정 공동 개발, 전문강사 지원, 한국선급 이러닝 과정 제공 등을 추진하며 협약 기간은 5년(1년씩 자동 연장)이다."
+    },
+    {
+     "title": "HD현대, 필리핀서‘첫 건조 선박’ 명명식 개최",
+     "source": "해양한국",
+     "link": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58428",
+     "time": "2026-12-18T09:46:10+09:00",
+     "summary": "HD현대가 17일 필리핀 수빅 HD현대필리핀 조선소에서 건조한 11만 5,000톤급 PC선 '오리온 제이드호' 명명식을 열었다. 납기보다 약 40일 앞당겨 내년 1월 초 인도할 예정이며, 2030년까지 필리핀 조선소 연 10척, 베트남 조선소 연 23척 건조체제를 구축할 계획이다."
+    },
+    {
+     "title": "52 개의 페르타미나 선박이 곧 아르나타라와 합류합니다.",
+     "source": "VOI.ID",
+     "link": "https://voi.id/kr/economy/606719",
+     "time": "2026-12-19T10:39:46+09:00",
+     "summary": ""
+    },
+    {
+     "title": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261219_0003915793",
+     "time": "2026-12-19T06:22:54+09:00",
+     "summary": "본문이 한미 정상회담 등 무관한 기사 목록 위주로 수집되어 이란의 호르무즈 '불법 통항' 선박 제재 감면 관련 내용은 확인되지 않는다. 해당 사안은 1번 기사를 참고할 수 있다."
+    },
+    {
+     "title": "2025년 국제 해양사고조사 토론회 개최",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=385042&section=&page=1360",
+     "time": "2026-12-19T00:18:28+09:00",
+     "summary": "중앙해양안전심판원이 7월 17일 부산에서 2025년 국제 해양사고조사 토론회를 개최한다. 주제는 선박 밀폐구역사고 조사사례와 암모니아 연료 추진선박의 위험성 등 대체연료 안전성이며, 한국·중국·뉴질랜드·필리핀 사고조사관과 국내 해운업체 종사자가 참여한다."
+    },
+    {
+     "title": "2022년 해양사고는 소폭 증가, 인명피해는 감소",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=304239&section=&page=3501",
+     "time": "2026-12-18T22:31:16+09:00",
+     "summary": "중앙해양안전심판원 통계에 따르면 2022년 해양사고는 2,863건으로 전년 대비 5.3% 증가했으나 사망·실종자는 99명(17.5% 감소), 부상자는 313명(20.2% 감소)이었다. 주요사고는 충돌이 가장 많았고 단순사고는 기관손상이 39.8%였으며, 사망·실종자 중 외국인 선원은 27명이다."
+    },
+    {
+     "title": "준해양사고 사례 공모전 개최",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=379701&section=&page=1456",
+     "time": "2026-12-18T22:20:31+09:00",
+     "summary": "중앙해양안전심판원이 5월 30일부터 8월 1일까지 '2025년도 준해양사고 사례 공모전'을 개최한다. 사고에 근접했다가 피한 사례를 공유해 유사 사고를 예방하기 위한 것으로, 우수작에는 해양수산부 장관상 등과 상금이 수여된다."
+    },
+    {
+     "title": "레저목적용 선박 위험요소를 찾아 해양사고 예방한다",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=379729&section=&page=1455",
+     "time": "2026-12-18T21:13:47+09:00",
+     "summary": ""
+    },
+    {
+     "title": "[해양경찰청] 인천대교 화재 선박 3명 구조 강중식 의인",
+     "source": "한국시민기자협회 뉴스포털1",
+     "link": "http://www.civilreporter.co.kr/news/articleView.html?idxno=551116",
+     "time": "2026-12-18T20:06:51+09:00",
+     "summary": "해양경찰청과 바다의품이 16일 바다의 의인상 시상식을 열었다. 강중식 의인은 인천대교 인근 화재 선박 승선원 3명과 좌초 낚시어선 승선원 22명 등 총 25명을 구조했고, 우수 해양재난구조대 5개소도 함께 선정됐다."
+    }
+   ]
+  },
+  {
+   "name": "규제·환경(IMO)",
+   "icon": "🌱",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "여수·광양항, 북극항로 거점 되려면…에너지 허브·선박연료 공급기지 구축 시급",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153995",
+     "time": "2026-12-18T15:09:02+09:00",
+     "summary": "전남광주통합특별시가 17일 여수광양항 북극항로 추진위원회에서 거점항만 육성전략을 논의했다. 에너지 허브, 친환경 선박연료 공급기지, 수리조선 클러스터 구축이 핵심 과제로 제시됐고 2027년 벌크화물 시범운항을 추진한다. 안정적 화물 수요와 선사·화주 참여 확보가 관건이다."
+    },
+    {
+     "title": "[세계 수소경제 대전환 ⑧] 수소의 새로운 시장…철강·암모니아·해운·항공산업의 대전환",
+     "source": "https://www.climatepol.com/",
+     "link": "https://www.climatepol.com/news/articleView.html?idxno=39510",
+     "time": "2026-12-19T11:13:45+09:00",
+     "summary": "수소경제의 성장 동력이 자동차에서 철강·암모니아·해운·항공 등 난감축 산업으로 옮겨가고 있다는 분석이다. IEA에 따르면 2025년 세계 수소 소비는 1억 톤을 넘었으나 저배출 수소는 약 100만 톤으로 1% 미만이다. 포스코는 HyREX 실증플랜트를 2028년 준공 목표로 건설 중이다."
+    },
+    {
+     "title": "2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서",
+     "source": "뉴스N연합",
+     "link": "https://www.newsyonhap.com/news/143150",
+     "time": "2026-12-19T09:33:32+09:00",
+     "summary": "IMO가 MEPC 85에서 온실가스 연료강도(GFI), 준수 가격 상한, 무탄소·저탄소 연료 인센티브 등 핵심 요소에 의견 접근을 이뤘다. 2029년 발효, 2030년 1월 1일 첫 준수 기간이 제시돼 국내 선사는 2027~28년 발주·용선 계약부터 반영해야 한다. 세부 수치는 2027년 4월 MEPC 86 등 후속 협상에서 정해진다."
+    },
+    {
+     "title": "아시아지역 국제해운 탈탄소전략 토론회 개최",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=305840&section=&page=3446",
+     "time": "2026-12-18T14:21:56+09:00",
+     "summary": "해양수산부가 4월 5~6일 부산에서 아시아지역 국제해운 탈탄소전략 고위급 심포지움을 연다. 베트남·필리핀·말레이시아·인도네시아 고위급 공무원을 초청해 IMO 탈탄소 규제 대응과 저·무탄소 연료 협력 방안을 논의한다. IMO의 2050 탄소중립 목표 상향 논의에 대비한 행사다."
+    },
+    {
+     "title": "빈센, 250㎾ 선박용 수소연료전지 RINA 형식승인…필수전력 적용 가능성 인정",
+     "source": "메가경제",
+     "link": "https://m.megaeconomy.co.kr/news/amp.html?ncode=1065575645508154",
+     "time": "2026-12-18T10:33:14+09:00",
+     "summary": "빈센이 자체 개발한 250kW급 선박용 수소연료전지 시스템(VPEM-P-250K)이 이탈리아 선급 RINA의 형식승인을 아시아 최초로 받았다. PEMFC 방식에 순발전 효율 최대 58.3%이며 필수전력 공급원으로서의 적용 가능성도 인정받았다. 복수 시스템을 결합해 MW급으로 확장할 수 있다."
+    },
+    {
+     "title": "토탈에너지스·셈코프, 싱가포르 LNG 벙커링 합작법인 출범… 2027년 1월 대형 전용선 투입",
+     "source": "한국공공정책신문",
+     "link": "http://knpp.co.kr/news/626398",
+     "time": "2026-12-18T09:19:41+09:00",
+     "summary": "토탈에너지스와 싱가포르 셈코프 퓨얼스가 50대 50 LNG 벙커링 합작법인을 설립하기로 했다. 2027년 1월부터 1만8600㎥급 전용 벙커링선을 싱가포르에 투입한다. 국내 항만도 친환경 벙커링 경쟁력 확보를 위한 정책·민간 투자 연계가 필요하다는 시사점이 제기됐다."
+    },
+    {
+     "title": "세계 최초 로터세일 보조·메탄올 이중연료 광석운반선 인도",
+     "source": "해양통신",
+     "link": "https://www.oceanpress.co.kr/news/article.html?no=32140",
+     "time": "2026-12-18T08:59:39+09:00",
+     "summary": "칭다오베이하이조선소가 로터세일 5기와 메탄올 이중연료 추진을 결합한 32만5000DWT급 VLOC '산둥즈하이호'를 세계 최초로 인도했다. 브라질~중국 항로에서 이론상 12% 이상 에너지 절감이 기대되며 연 연료 2000톤, CO2 6000톤 이상을 줄일 전망이다. 발레와 25년 장기 용선계약을 맺은 10척 프로젝트의 첫 선박이다."
+    },
+    {
+     "title": "한국-싱가포르, 해사안전·녹색해운 협력 강화",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=395649&section=&page=1145",
+     "time": "2026-12-18T01:14:14+09:00",
+     "summary": "해양수산부가 11월 3일 부산에서 제10차 한-싱가포르 해사안전정책회의를 개최한다. 항만국 통제, 국제해운 탈락소·디지털화, IMO 공동 대응과 함께 한-싱 녹색·디지털 해운항로 사전 타당성 연구 등을 협의한다. 11월 말 IMO 이사국 선거와 2026년 부산 세계 해사의 날 행사 협력도 논의한다."
+    }
+   ]
+  },
+  {
+   "name": "항만·물류",
+   "icon": "🏗️",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "해진공, 인천신항 터미널에 3900억 지원",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334541",
+     "time": "2026-12-19T10:17:43+09:00",
+     "summary": "한국해양진흥공사와 산업은행이 인천신항 1-2단계 컨테이너터미널 사업에 총 3,900억 원 규모 금융 약정을 체결했다. 부산신항에 이은 국내 두 번째 완전 자동화 터미널로 2028년 10월 개장 예정이며, 연간 164만TEU를 처리할 수 있다."
+    },
+    {
+     "title": "BPA, 영도 크루즈터미널 출입국 검역시설 확대",
+     "source": "현대해양",
+     "link": "https://www.hdhy.co.kr/news/articleView.html?idxno=35889",
+     "time": "2026-12-19T05:04:39+09:00",
+     "summary": "부산항만공사가 5,000명 이상 대형 크루즈선 기항 증가로 보안검색 병목이 이어지자 영도 크루즈터미널 내 출입국 심사·검역시설(CIQ) 확충에 나선다. 공사 기간 단축을 위해 모듈러 건축공법을 적용할 예정이다."
+    },
+    {
+     "title": "북극항로 개척 본격화…정예 극지 해기사 매년 20명 양성",
+     "source": "현대해양",
+     "link": "https://www.hdhy.co.kr/news/articleView.html?idxno=35890",
+     "time": "2026-12-19T04:11:11+09:00",
+     "summary": "정부가 제1차 북극항로위원회에서 부산항 북항과 진해신항을 거점으로 북극항로를 개척하고, 극지 해기사를 매년 20명씩 양성하겠다고 밝혔다. 금융위는 동남권투자공사 설립 출자액 500억 원을 2027년 본예산에 반영할 예정이다."
+    },
+    {
+     "title": "부산해수청, 「제5차 항만운영협약」 체결",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334536",
+     "time": "2026-12-18T16:28:44+09:00",
+     "summary": "부산해수청이 전쟁·재난·해운업체 파산 등 비상 시에도 항만 기능을 유지하기 위해 예선·하역·줄잡이·화물고정 4개 업종 11개사와 제5차 항만운영협약을 체결한다. 협약 기간은 3년(2027~2029년)으로 늘어나며, 업체는 항만시설 사용료 감면 등을 지원받는다."
+    },
+    {
+     "title": "해양진흥공사, 인천신항 자동화부두 건설에 3900억 금융지원",
+     "source": "코리아쉬핑가제트",
+     "link": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148754",
+     "time": "2026-12-18T15:43:00+09:00",
+     "summary": ""
+    },
+    {
+     "title": "인천항만공사, 내년 예산 7,302억원 확정…신항·내항 개발 투자 확대",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153994",
+     "time": "2026-12-18T14:59:50+09:00",
+     "summary": "인천항만공사가 2027년 예산을 전년 대비 7.1% 늘린 7,302억 원으로 확정했다. 인천신항 1-2단계에 1,191억 원(52.9% 증가), 내항 재개발에 201억 원을 투입하며, 자산 매각과 유휴부지 임대로 재무 부담을 줄일 계획이다."
+    },
+    {
+     "title": "BPA \"부산항 2500만TEU 기념 커피 쏜다\"",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334531",
+     "time": "2026-12-18T14:17:00+09:00",
+     "summary": "부산항만공사가 부산항 역대 최대 물동량 2,500만TEU 달성을 기념해 18일 신항에서 화물차 운전자와 항만 근로자 약 700명에게 커피차 2대로 커피와 차를 제공했다."
+    },
+    {
+     "title": "부산시, 해양수도 분권 본격 논의…항만 정책 결정권 확대 추진",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153986",
+     "time": "2026-12-18T12:19:59+09:00",
+     "summary": "부산시가 해양수산부 이전을 계기로 항만 정책 참여와 의사결정 권한을 넓히는 '협력형 해양자치'를 추진하며 18일 시민협력 토론회를 연다. 항만 업무 일괄 이양보다 시민 생활과 가까운 분야부터 단계적으로 권한 확대를 협의하고, 해운기업 본사 이전과 해양금융 강화도 추진한다."
+    },
+    {
+     "title": "부산항만공사, 내년 안전예산 464억원 편성…종사자 사망사고 '제로' 추진",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153983",
+     "time": "2026-12-18T11:35:43+09:00",
+     "summary": "부산항만공사가 2027년 안전관리 예산을 올해보다 28억 원(6.5%) 늘린 464억 원으로 편성하고, 종사자 사망사고 '0건'을 목표로 15개 중점과제를 추진한다. AI 등 스마트 안전기술을 도입하고 자연재난 대응체계를 강화할 계획이다."
+    },
+    {
+     "title": "부산항, 전쟁·재난에도 항만 운영 유지…11개 업체와 비상운영협약",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153958",
+     "time": "2026-12-18T11:00:00+09:00",
+     "summary": "부산해수청이 전쟁·재난·해운업체 파산 시에도 항만 운영을 유지하기 위해 11개 업체와 제5차 항만운영협약을 체결한다. 2016년 한진해운 사태를 계기로 도입된 제도로, 협약 기간을 3년(2027~2029년)으로 늘리고 사용료 감면 등을 지원한다."
+    }
+   ]
+  },
+  {
+   "name": "조선·선박금융",
+   "icon": "🚢",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "KR·현대해상·비즐리, 선박 사이버보험 협력",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334542",
+     "time": "2026-12-19T10:24:08+09:00",
+     "summary": "KR(한국선급)이 12월 17일 현대해상, 비즐리와 선박 사이버보험 협력 3자 MOU를 체결했다. 현대해상이 국내 해운업계 대상 보험을 출시하고 비즐리는 인수 솔루션, KR은 사이버보안 인증·검사를 맡는다. 향후 사이버보안 부기부호 등 선급 인증 결과를 보험 심사·혜택과 연계하는 방안도 협의한다."
+    },
+    {
+     "title": "HD한국조선해양, HD현대중공업의 등급전망 ‘긍정적(Positive)’으로 변경",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73655",
+     "time": "2026-12-19T08:55:45+09:00",
+     "summary": "한국기업평가가 12월 18일 HD한국조선해양과 HD현대중공업의 신용등급(AA-)을 유지하되 전망을 '안정적'에서 '긍정적'으로 올렸다. 2026년 9월 누계 매출 25.4조원(+16.4%), 영업이익 4.4조원(+55.2%)이며 수주잔고는 85.5조원, 순현금은 10.7조원이다. 고가 물량 건조와 재무완충력, 엔진·특수선 경쟁력이 근거다."
+    },
+    {
+     "title": "[해양수도 1년①] 4개 선사 부산행·131억 지원 가동···'해양수도' 2단계 도약 시험대",
+     "source": "서울파이낸스",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646091",
+     "time": "2026-12-19T09:00:00+09:00",
+     "summary": "해수부 부산 이전 1년을 맞아 HMM, K-LNG(옛 SK해운), 에이치라인해운 등 4개 선사가 본점을 부산으로 옮겼다. 내년부터 총 131억4000만원 규모 지원이 시작되며, 해수부 예산 121억원은 이전 선사의 친환경 선박 건조 보조금이고 해진공은 선주사업에서 우대한다. 다만 HMM은 부산 입주 인원이 120여 명에 그치는 등 실질 기능 이전과 지원 규모의 한계가 지적된다."
+    },
+    {
+     "title": "HD한국조선해양, 가스선 수주 릴레이",
+     "source": "이투데이",
+     "link": "https://m.etoday.co.kr/view_photo.php?idxno=2656610&seq=1",
+     "time": "2026-12-19T00:41:49+09:00",
+     "summary": ""
+    },
+    {
+     "title": "Avenir, LNG 벙커링선 2척 발주…Axpo와 용선 계약 - 뉴스 및 통계",
+     "source": "IndexBox",
+     "link": "https://www.indexbox.io/ko/blog/stolt-nielsen-and-nyk-order-two-lng-bunker-vessels-for-avenir/",
+     "time": "2026-12-18T20:00:42+09:00",
+     "summary": "Stolt-Nielsen과 NYK가 공동 소유한 Avenir LNG가 중국 CIMC SOE에 1만2,500㎥급 LNG 벙커링선 2척을 발주했으며 2029년 인도 예정이다. 첫 선박은 스위스 Axpo와 9년 확정 용선계약을 맺었고 두 번째 선박의 용선자와 계약금액은 비공개다. 이로써 Avenir의 벙커링·공급 선대는 9척으로 늘어난다."
+    },
+    {
+     "title": "내년 K-조선 수주 17% 줄어도…고가",
+     "source": "이투데이",
+     "link": "https://m.etoday.co.kr/view_photo.php?idxno=2656976&seq=1",
+     "time": "2026-12-18T18:31:31+09:00",
+     "summary": ""
+    },
+    {
+     "title": "한국, 중남미 5대 핵심 시장 페루와 조선산업 협력 강화",
+     "source": "뉴스팟",
+     "link": "http://www.todaysn.com/459546",
+     "time": "2026-12-18T17:28:00+09:00",
+     "summary": "산업통상부는 이재명 대통령의 페루 국빈 방문을 계기로 12월 17일 페루 생산부와 조선협력 MOU를 체결했다. 공동실무그룹을 구성해 기술협력·표준·훈련을 추진하고, KOTRA와 HD현대도 각각 협력 MOU를 맺었다. 내년 상반기 한-페루 FTA 공동위도 열기로 했다."
+    },
+    {
+     "title": "선박 건조 부담은 낮추고, 바닷길 안전은 높이는 연안선박 현대화 지원",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=410985&section=&page=873",
+     "time": "2026-12-18T16:30:00+09:00",
+     "summary": "해양수산부가 2월 23일~3월 13일 '연안선박 현대화 펀드' 2026년 제1차 지원 대상자를 공모한다. 펀드는 선가의 30~60%를 지원하며 지금까지 2,390억원으로 11척 건조를 지원 중이다. 올해부터 지원비율별 선가 구간을 2.5배 상향했다."
+    },
+    {
+     "title": "정부, 페루와 조선업 상생모델 구축… 방산 수주와 연계",
+     "source": "브릿지경제",
+     "link": "https://www.viva100.com/article/20261218500733",
+     "time": "2026-12-18T16:28:00+09:00",
+     "summary": "정부가 12월 17일 페루와 조선협력 MOU를 체결하고 방산 수주와 연계한 조선산업 상생모델을 구축하기로 했다. HD현대는 페루 SIMA 국영 조선소와 상선 건조협력 MOU를 맺었고, 내년 상반기 한-페루 FTA 공동위 개최에도 합의했다. 고려아연은 페루 SIMSA와 10년간 5~8억달러 규모 아연정광 공급계약을 체결했다."
+    },
+    {
+     "title": "고개드는 조선株…전문가 \"밸류 매력적\"",
+     "source": "머니투데이",
+     "link": "https://www.mt.co.kr/stock/2026/12/18/2026121816071679520",
+     "time": "2026-12-18T16:20:48+09:00",
+     "summary": "12월 18일 조선주가 일제히 올라 HD현대중공업은 6.18% 상승한 27만5000원, KRX 조선 TOP10 지수는 3.67% 올랐다. 한화오션의 LNG선 10척·MGC 2척 수주, HD한국조선해양의 LNG선 2척(6629억원)·LPG선 6척(5805억원) 수주 등이 호재였다. 증권가는 중국 증설 위협에도 밸류에이션이 저평가라고 분석했다."
+    }
+   ]
+  },
+  {
+   "name": "Global Shipping",
+   "icon": "🌏",
+   "lang": "en",
+   "items": [
+    {
+     "title": "Clarksons shipping rate index pulls back as tanker market continues downward spiral",
+     "source": "TradeWinds News",
+     "link": "https://www.tradewindsnews.com/tankers/clarksons-shipping-rate-index-pulls-back-as-tanker-market-continues-downward-spiral/2-1-2091494",
+     "time": "2026-12-19T11:57:38+09:00",
+     "summary": "클락슨 리서치의 ClarkSea 지수가 한 주간 6% 하락해 일일 5만7,700달러를 기록했다. 10월 VLCC 운임 사상 최고 때의 약 8만5,000달러에서 32.1% 내렸으나 여전히 매우 높은 수준이다. 유조선 시장 하락이 주도했고 컨테이너선은 소폭 올랐다.",
+     "title_ko": "클락슨 선박 운임지수 하락…유조선 시장 하락세 지속"
+    },
+    {
+     "title": "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues",
+     "source": "TradeWinds News",
+     "link": "https://www.tradewindsnews.com/ship-management/us-sanctions-ship-managers-agent-customs-broker-and-vlgc-as-economic-fury-continues/2-1-2091485",
+     "time": "2026-12-19T05:49:56+09:00",
+     "summary": "미 국무부가 이란산 원유·석유화학제품 운송에 연루됐다며 선박관리회사 2곳, 대리점, 통관업자, VLGC 1척을 제재했다. '경제적 분노 작전'의 일환으로 해운 서비스 제공자까지 제재 대상이 확대되고 있다.",
+     "title_ko": "미국, 선박관리사·대리점·통관업자·VLGC 제재…'경제적 분노' 계속"
+    },
+    {
+     "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+     "time": "2026-12-19T03:59:29+09:00",
+     "summary": "그리스 선박관리사 인터유니티 매니지먼트가 탱커 심미호의 기름 섞인 폐수 불법 배출을 은폐해 미 법무부로부터 벌금 200만 달러와 4년 보호관찰을 받았다. 선박 기관사들이 유수분리기를 우회해 배출하고 기름기록부를 허위 작성해 해안경비대에 제출했다.",
+     "title_ko": "그리스 탱커 운영사, 유성 폐기물 배출 은폐로 200만 달러 벌금"
+    },
+    {
+     "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+     "time": "2026-12-19T03:49:19+09:00",
+     "summary": "아메리칸 라인메탈과 탬파항이 미 해군의 GMF140 프리깃 선정을 전제로 플로리다 조선소 추진 양해각서를 체결했다. 최소 1,700개 일자리가 예상되나 해군 발주가 아니며 사업비와 일정은 확정되지 않았고 승인과 조달 결정에 달려 있다.",
+     "title_ko": "라인메탈, 해군 선정 조건으로 탬파 프리깃 조선소 추진"
+    },
+    {
+     "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+     "time": "2026-12-19T02:00:56+09:00",
+     "summary": "EU 아탈란타 작전이 12월 16일 아덴만에서 제재 대상 탱커 MD 미란다호를 나포 없이 승선 검사해 무국적선임을 확인했다. 러시아 그림자선단 연계 의심 선박으로, 이달 두 번째 선적국 확인 승선이다. 승선 선원 23명이며 선박은 오만으로 계속 항해했다.",
+     "title_ko": "EU 해군, 아덴만에서 두 번째 제재 탱커 승선 검사"
+    },
+    {
+     "title": "Avenir LNG books newbuilding duo with one vessel fixed long-term",
+     "source": "TradeWinds News",
+     "link": "https://www.tradewindsnews.com/gas/avenir-lng-books-newbuilding-duo-with-one-vessel-fixed-long-term/2-1-2090830",
+     "time": "2026-12-19T01:59:50+09:00",
+     "summary": "아베니르 LNG가 중국 난퉁 CIMC SOE에 1만2,500㎥급 LNG 벙커선 2척을 발주했으며 인도는 2029년이다. 첫 인도 선박은 스위스 악포 그룹과 장기 용선계약을 체결했고 카리브해 사업에 투입될 예정이다.",
+     "title_ko": "아베니르 LNG, 신조 2척 발주…1척은 장기 용선 확정"
+    },
+    {
+     "title": "Biggest open flag states threaten to block LRIT reforms in major IMO protest",
+     "source": "Lloyd's List",
+     "link": "https://www.lloydslist.com/LL1159654/Biggest-open-flag-states-threaten-to-block-LRIT-reforms-in-major-IMO-protest",
+     "time": "2026-12-19T01:45:13+09:00",
+     "summary": "상위 3대 개방형 선적국이 IMO에서 새로 채택된 LRIT 개편안의 발효를 의결권으로 막겠다고 위협하고 있다. 실제 가능 여부가 IMO 외교에 큰 영향을 줄 전망이다.",
+     "title_ko": "최대 개방형 선적국들, IMO서 LRIT 개편 저지 시사"
+    },
+    {
+     "title": "Gulf Shipping Attacks Reach Wartime High",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+     "time": "2026-12-19T01:37:20+09:00",
+     "summary": "오비탈 리스크에 따르면 걸프 해역 상선 공격이 전쟁 개시 후 최고 수준으로, 12월 13~16일 14척, 16일 하루 7척이 피격됐다. 호르무즈 통항량은 개전 전보다 약 80% 적고, IRGC가 선박 간 원유 환적에 경고해 추가 공격 가능성이 높다.",
+     "title_ko": "걸프 해역 선박 공격, 전쟁 이후 최고치"
+    },
+    {
+     "title": "Freight Market Report 18/12-2026 Presented By IC Shipbrokers",
+     "source": "Shipping Telegraph",
+     "link": "https://shippingtelegraph.com/freight-news/freight-market-report-18-12-2026-presented-by-ic-shipbrokers/",
+     "time": "2026-12-18T23:35:23+09:00",
+     "summary": "IC 쉬프브로커스에 따르면 12월 18일 건화물선 시장은 케이프사이즈가 소폭 상승했고 파나막스·수프라막스·핸디사이즈는 소폭 하락했다. 원유·제품운반선 시장도 활동이 둔화되며 운임이 약보합이었다.",
+     "title_ko": "2026년 12월 18일 운임 시장 보고서 (IC 쉬프브로커스)"
+    },
+    {
+     "title": "MSC raises Far East freight rates to Europe, North Africa and Black Sea for January",
+     "source": "Container News",
+     "link": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea-for-january/",
+     "time": "2026-12-18T23:00:09+09:00",
+     "summary": "",
+     "title_ko": "MSC, 1월 극동발 유럽·북아프리카·흑해 운임 인상"
+    }
+   ]
+  },
+  {
+   "name": "관심 회사",
+   "icon": "🏢",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "HMM, 공정거래 'AA' 등급 획득",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334540",
+     "time": "2026-12-19T10:05:17+09:00",
+     "summary": "HMM이 공정거래위원회 '2026년도 공정거래 자율준수 프로그램(CP) 등급평가'에 올해 처음 참여해 'AA' 등급을 받았다. 'AA' 등급 이상 기업은 과징금·시정조치 감경, 직권조사 면제 등의 인센티브를 받으며, HMM은 지난해 ISO 37001·37301 통합인증도 획득했다."
+    },
+    {
+     "title": "해운협회 \"장금상선 유조선 2척 드론 피격 보도 사실과 달라\"…인명피해 없어",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=153968",
+     "time": "2026-12-18T09:58:00+09:00",
+     "summary": "한국해운협회는 트레이드윈즈가 보도한 장금상선 관련 유조선 2척의 UAE 푸자이라 해상 드론 피격 내용이 사실과 다르다고 밝혔다. 플라타 싱가포르호는 공격받지 않았고 오션 로열티호는 드론이 충돌했으나 손상이 경미하며, 두 선박 모두 정상 운항 중이고 인명피해도 없다. 다만 이는 장금상선 측을 통해 확인한 내용으로 당국의 별도 조사 결과는 없다."
+    },
+    {
+     "title": "ONE, HMM과 인도~지중해 3년 협력 깼다…직항 전격 폐지",
+     "source": "한국신용신문",
+     "link": "https://www.creditnews.kr/news/articleView.html?idxno=33990",
+     "time": "2026-12-19T06:01:00+09:00",
+     "summary": "ONE이 HMM과 공동 운영하던 인도~지중해 직항 노선 'IOM'의 선복공유협정(VSA)을 종료하고, 물동량을 인도~유럽 'IOX' 서비스에 통합한다. 지중해행 화물은 이집트 다미에타와 스페인 발렌시아에서 환적하게 되어, 기존 이용 화주는 운송 시간 증가와 인도 지연 위험을 감수해야 한다."
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "headline": "VLCC 운임 급락 속 컨테이너 운임 4년여 만에 최고, 호르무즈 위험 지속",
+  "sections": [
+   {
+    "name": "해운 시황·운임",
+    "points": [
+     {
+      "text": "SCFI가 4주 연속 올라 3,800선을 넘었고 아시아~유럽 운임도 급등했다.",
+      "refs": [
+       5,
+       7
+      ]
+     },
+     {
+      "text": "MSC·CMA CGM은 1월 1일부터 아시아~북유럽 FAK를 7,000달러로 발표했으나 예약률은 낮아졌다.",
+      "refs": [
+       5
+      ]
+     },
+     {
+      "text": "VLCC 운임은 10월 정점 이후 큰 폭으로 하락했지만 2025년 평균보다는 높다.",
+      "refs": [
+       3,
+       4
+      ]
+     },
+     {
+      "text": "KMI는 선복 공급이 늘어도 해상운임이 급락할 가능성은 낮다고 전망했다.",
+      "refs": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "name": "선박관리·안전·선원",
+    "points": [
+     {
+      "text": "이란 PGSA가 무승인 호르무즈 통과 선박에 12월 31일까지 시정하면 특별 심사하겠다고 밝혔다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "PGSA 위반 명단은 22척이 추가돼 총 294척이며, 통항 승인권의 국제법적 효력은 논란이다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "인천해사고와 한국선급이 해기사 양성을 위한 교육협력 MOU를 체결했다.",
+      "refs": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "name": "규제·환경(IMO)",
+    "points": [
+     {
+      "text": "IMO 온실가스 규제는 2029년 발효가 제시됐고 선사는 2027~28년 발주·용선부터 반영해야 한다.",
+      "refs": [
+       3
+      ]
+     },
+     {
+      "text": "LNG 벙커링 확대와 수소연료전지 형식승인 등 친환경 연료 인프라가 진전됐다.",
+      "refs": [
+       5,
+       6
+      ]
+     },
+     {
+      "text": "세계 최초 로터세일 보조·메탄올 이중연료 VLOC가 인도됐다.",
+      "refs": [
+       7
+      ]
+     },
+     {
+      "text": "여수·광양항은 북극항로 거점을 위해 연료 공급기지 구축이 과제로 제시됐다.",
+      "refs": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "name": "항만·물류",
+    "points": [
+     {
+      "text": "해진공과 산은이 인천신항 자동화 터미널에 3,900억 원 금융 약정을 맺었다.",
+      "refs": [
+       1,
+       5
+      ]
+     },
+     {
+      "text": "인천항만공사 내년 예산은 7,302억 원으로 신항·내항 투자가 확대된다.",
+      "refs": [
+       6
+      ]
+     },
+     {
+      "text": "부산해수청이 전쟁·재난 시에도 항만을 유지하는 제5차 항만운영협약을 체결한다.",
+      "refs": [
+       4,
+       10
+      ]
+     },
+     {
+      "text": "부산항은 역대 최대 2,500만TEU를 달성했고 내년 안전예산을 464억 원으로 늘린다.",
+      "refs": [
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "name": "조선·선박금융",
+    "points": [
+     {
+      "text": "한기평이 HD한국조선해양·HD현대중공업의 등급 전망을 긍정적으로 올렸다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "조선주는 LNG선·LPG선 수주 호재로 일제히 올랐다.",
+      "refs": [
+       10
+      ]
+     },
+     {
+      "text": "KR·현대해상·비즐리가 선박 사이버보험 협력 MOU를 체결했다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "정부는 페루와 조선협력 MOU를 맺었고 Avenir는 LNG 벙커링선 2척을 발주했다.",
+      "refs": [
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Global Shipping",
+    "points": [
+     {
+      "text": "걸프 상선 공격이 전쟁 개시 후 최고 수준이고 호르무즈 통항량은 개전 전보다 약 80% 적다.",
+      "refs": [
+       8
+      ]
+     },
+     {
+      "text": "미국이 선박관리회사와 대리점 등 해운 서비스 제공자까지 이란 관련 제재를 확대했다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "클락슨 ClarkSea 지수는 유조선 약세로 주간 6% 하락했다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "그리스 선박관리사가 기름 배출 은폐로 미 법무부에서 벌금 200만 달러를 받았다.",
+      "refs": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "name": "관심 회사",
+    "points": [
+     {
+      "text": "ONE이 HMM과의 인도~지중해 직항 선복공유협정을 종료하고 환적 방식으로 바꾼다.",
+      "refs": [
+       3
+      ]
+     },
+     {
+      "text": "해운협회는 장금상선 유조선 드론 피격 보도가 사실과 다르다고 밝혔다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "HMM이 공정거래 자율준수 프로그램 평가에서 AA 등급을 받았다.",
+      "refs": [
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "checkpoints": [
+   "PGSA의 12월 31일 시정 기한과 관련해 호르무즈 통항 이력과 제재 위험을 선사 차원에서 점검하세요.",
+   "미국 제재가 선박관리회사까지 확대되고 있으니 관리 선박의 거래 상대방과 화물 출처를 확인하세요.",
+   "기름기록부 허위 작성 등 환경 위반으로 벌금이 부과된 사례가 있으니 유수분리기와 기록부 관리 실태를 점검하세요."
+  ],
+  "indices": [
+   {
+    "name": "SCFI",
+    "value": "3,812.91",
+    "change": "+2.62%",
+    "note": "12/18 발표"
+   },
+   {
+    "name": "WCI",
+    "value": "4,609달러/FEU",
+    "change": "+6%",
+    "note": "12/17 발표"
+   }
+  ]
+ }
+}
