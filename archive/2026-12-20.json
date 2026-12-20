@@ -1,0 +1,686 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T12:46+09:00",
+ "market": [
+  {
+   "name": "원/달러",
+   "value": 1347.0,
+   "prev": 1338.800048828125,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/유로",
+   "value": 1432.9,
+   "prev": 1444.2099609375,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/100엔",
+   "value": 828.5,
+   "prev": 834.3914985656738,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "브렌트유",
+   "value": 87.8,
+   "prev": 89.66000366210938,
+   "fmt": "{:,.2f}",
+   "unit": "$"
+  }
+ ],
+ "sections": [
+  {
+   "name": "해운 시황·운임",
+   "icon": "📈",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "드류리 발표, 컨테이너 운임, 종합지수 3주 연속 상승...유럽향 15% 급등",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73664",
+     "time": "2026-12-19T16:56:01+09:00",
+     "summary": "드류리 WCI 종합지수가 전주 대비 6% 오른 FEU당 4,609달러로 3주 연속 상승했다. 상하이발 로테르담향과 제노바향이 각각 15% 올랐고, LA향은 3% 하락, 뉴욕향은 4% 상승했다. 춘절 전 조기 출하와 선사의 1월 FAK·PSS 인상 발표로 유럽향은 추가 상승이 전망된다."
+    },
+    {
+     "title": "드류리 발표, 아시아역내 운임 1% 상승...5주 연속 상승세 이어가",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73663",
+     "time": "2026-12-19T16:54:43+09:00",
+     "summary": "드류리 아시아역내 운임지수(IACI)는 FEU당 1,542달러로 전주 대비 1% 올라 5주 연속 상승했다. 자카르타향은 4% 상승, 마닐라향은 16%, 부산향은 5% 하락했다. 춘절·라마단 전 막바지 수요로 단기 상승 가능성이 있으며, CMA CGM은 2027년 1월 중국-동남아 신규 항로 NV8을 개설한다."
+    },
+    {
+     "title": "컨테이너선, 2027 - 2028년 수급 대폭 완화 전망...BIMCO, 준공량이 역대 최고",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73662",
+     "time": "2026-12-19T16:52:02+09:00",
+     "summary": "BIMCO는 2027년 370만TEU, 2028년 550만TEU의 역대 최대 컨테이너선 인도로 2027~2028년 수급이 크게 완화될 것으로 전망했다. 공급은 2027년 6.5~7.5%, 2028년 11~12% 늘지만 수요는 2027년 1~3% 감소하고, 수에즈 복귀로 운임·용선료·중고선가가 큰 폭으로 하락할 것으로 봤다. 3,000TEU 미만 선형은 상대적으로 영향이 작다."
+    },
+    {
+     "title": "SCFI(상하이발 컨운임지수)12/18",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73661",
+     "time": "2026-12-19T14:19:31+09:00",
+     "summary": ""
+    },
+    {
+     "title": "내년 컨선 '선복과잉→운임 급락' 우려는 맞을까",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/news/article.html?no=32159",
+     "time": "2026-12-20T08:36:18+09:00",
+     "summary": "BIMCO는 2027~2028년 신조선 인도 급증과 수에즈 운하 복귀로 컨테이너선 공급과잉이 심화될 것으로 전망했다. 선복 공급은 2027년 6.5~7.5%, 2028년 11~12% 늘고 수요는 각각 1~3% 감소·증가에 그친다. 다만 지난해에도 비슷한 전망이 지정학 위기와 항만 혼잡으로 빗나간 바 있다."
+    },
+    {
+     "title": "VLCC 운임 한 달 새 26% 하락",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/news/article.html?no=32157",
+     "time": "2026-12-19T08:37:32+09:00",
+     "summary": "VLCC 운임이 10월 정점 이후 하락해 12월 초 TD3C는 WS 925로 10월 대비 26%, TD22 일괄운임은 52% 떨어졌다. 공선 선박 증가와 사우디 등 원유 선적 감소가 원인이다. 다만 수준은 2025년 연평균의 12.6배·3.4배로 여전히 높아 본격 침체로 보기는 어렵다."
+    },
+    {
+     "title": "'컨' 운임 인상 공세…아시아~유럽 운임 15% 급등",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/news/article.html?no=32154",
+     "time": "2026-12-19T07:41:01+09:00",
+     "summary": "드류리 WCI가 전주 대비 약 6% 오른 FEU당 4,609달러를 기록했고 로테르담향·제노바향은 각각 15% 상승했다. MSC·CMA CGM은 2027년 1월 아시아~북유럽에 FEU당 7,000달러 FAK를, 머스크는 PSS 2,000달러를 발표했다. 다만 51주차 예약률이 122%에서 76%로 낮아지는 등 수요 둔화 신호도 나타난다."
+    }
+   ]
+  },
+  {
+   "name": "선박관리·안전·선원",
+   "icon": "⚓",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "흑해 유조선 드론 피격·화재…튀르키예 선장 실종, 상선 3척 공격",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154026",
+     "time": "2026-12-20T09:10:00+09:00",
+     "summary": "루마니아 술리나 운하 인근 흑해에서 18일 유조선 '오리스 소피'호 등 상선 3척이 드론 공격을 받았다. 유조선은 화재가 났고 승선 14명 중 튀르키예 국적 선장이 실종돼 수색 중이다. 루마니아 대통령은 러시아를 비난했으나 러시아는 부인했고 공격 주체는 확인되지 않았다."
+    },
+    {
+     "title": "미국, 이란 석유·석유화학 해상운송망 추가 제재…선박관리업체·해운대리점 겨냥",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154025",
+     "time": "2026-12-20T09:00:00+09:00",
+     "summary": "미 재무부가 18일 이란산 석유·석유화학제품 운송 관련 기업 12곳, 개인 4명, 선박 1척을 제재했다. 선박관리업체 2곳, 해운대리점 1곳, 통관업체 1곳이 포함됐다. 이들과 거래하는 기업은 금융거래 제한과 자산 동결 위험에 노출될 수 있다."
+    },
+    {
+     "title": "PGSA \"최근 5개월간 승인 없이 통과한 선박…12월 31일까지 시정 조치하면 특별 심사\"",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154010",
+     "time": "2026-12-19T08:02:12+09:00",
+     "summary": "이란 PGSA는 최근 5개월간 승인 없이 호르무즈 해협을 통과한 선박이 12월 31일까지 위반 사항을 시정하면 제재 감면 심사에서 특별히 고려하겠다고 밝혔다. PGSA의 위반 선박 명단은 294척이다. 이란의 통항 승인 권한은 국제법적 효력에 논란이 있어 업계는 IMO 안전정보와 제재 위험을 함께 검토해야 한다."
+    },
+    {
+     "title": "해수부, 1000억원 '해양수도권 육성 펀드' 출범...선박금융·스타트업 투자",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.mtn.co.kr/article/2026122010275556385",
+     "time": "2026-12-20T11:00:30+09:00",
+     "summary": "해양수산부가 부산시, 해양진흥공사, 자산관리공사, BNK금융그룹과 함께 1000억원 규모 '해양수도권 육성 지원 펀드'를 조성하고 21일 출범식을 연다. 500억원은 중소·중견 해운사 선박금융 등 조선·해양 산업에, 500억원은 부산 지역 기업 지원에 쓰이며 내년 초부터 투자를 시작한다."
+    },
+    {
+     "title": "월 1700만원에 선장 모시는데···신입 채용 줄이는 해운사들",
+     "source": "시사저널e",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425887",
+     "time": "2026-12-20T09:50:00+09:00",
+     "summary": "HMM오션서비스가 선장에게 월 1703만원 이상, 기관장에게 월 1681만원 이상을 제시하며 채용에 나섰다. 승선 기간 단축과 휴가 확대로 선박당 필요한 선장·기관장이 늘었다. 반면 주요 선사 16곳의 초급 해기사 채용은 613명에서 521명으로 15% 줄어, 장기적으로 숙련 인력 확보가 어려워질 수 있다는 우려가 나온다."
+    },
+    {
+     "title": "완도해경, 완도항 계류선박 화재 신속 대응…연쇄 확산·해양오염 원천 차단",
+     "source": "서울뉴스통신",
+     "link": "http://www.snakorea.com/news/articleView.html?idxno=1073308",
+     "time": "2026-12-19T17:57:14+09:00",
+     "summary": ""
+    },
+    {
+     "title": "백학선 서해해경청장, 동절기 해양사고 예방 유관기관 방문 등 현장 행보",
+     "source": "일간투데이",
+     "link": "https://www.dtoday.co.kr/news/articleView.html?idxno=811709",
+     "time": "2026-12-19T17:37:20+09:00",
+     "summary": "백학선 서해해경청장이 17일 목포항예선협의회와 목포 VTS를 방문해 동절기 해양사고 예방과 민·관 합동 동원 체계를 점검했다. 기상특보 시 무리한 운항 자제, 예인줄 등 사전 점검, 사고 시 신속한 동원 협조를 당부했다."
+    },
+    {
+     "title": "하노이 수상 경찰, 선박 관리 강화, 강 노선에서 위반 방지",
+     "source": "Laodong.vn",
+     "link": "https://ko.laodong.vn/giao-thong/canh-sat-duong-thuy-ha-noi-siet-quan-ly-tau-thuyen-ngan-vi-pham-tren-cac-tuyen-song-1819558.ldo",
+     "time": "2026-12-19T16:28:05+09:00",
+     "summary": ""
+    },
+    {
+     "title": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261219_0003915793",
+     "time": "2026-12-19T06:22:54+09:00",
+     "summary": "이란이 승인 없이 호르무즈 해협을 통과한 선박에 대해 시정 조치를 하면 제재 감면을 검토하겠다는 입장을 시사했다는 제목의 기사다. 가져온 본문에는 이 내용이 없고 관련 없는 다른 기사 제목들만 담겨 있어 더 확인되는 내용은 없다."
+    }
+   ]
+  },
+  {
+   "name": "규제·환경(IMO)",
+   "icon": "🌱",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "“화석연료보다 싸게”…공기로 선박 연료 뽑는 스타트업 퓨구 [호주, 에너지를 바꾸다]",
+     "source": "세계일보",
+     "link": "https://m.segye.com/view/20261219506476",
+     "time": "2026-12-20T09:02:00+09:00",
+     "summary": "호주 스타트업 퓨구는 공기 중 CO2와 태양광 전기로 e-메탄올을 만드는 디젤 발전기 크기의 '에어리파이너리'(연 7.5t)를 개발해 대량생산 시 t당 530달러를 목표로 한다. 현재 e-메탄올은 t당 1000달러 이상이며 메탄올 연료 선박은 179척 운항, 286척이 2031년까지 인도 예정이나 그린 메탄올 공급은 올해 말 약 90만t에 그친다."
+    },
+    {
+     "title": "[세계 수소경제 대전환 ⑧] 수소의 새로운 시장…철강·암모니아·해운·항공산업의 대전환",
+     "source": "https://www.climatepol.com/",
+     "link": "https://www.climatepol.com/news/articleView.html?idxno=39510",
+     "time": "2026-12-19T11:13:45+09:00",
+     "summary": "철강·화학·해운·항공 등 난감축 산업이 청정수소의 새 전략시장으로 부상하고 있다. IEA에 따르면 2025년 세계 수소 소비는 1억 톤을 넘었으나 저배출 수소는 약 100만 톤으로 1%에도 못 미친다. 높은 생산원가와 탄소가격·환경규제가 시장 형성의 핵심 변수이며, 해운은 합성연료 원료로 수소를 활용할 수 있다."
+    },
+    {
+     "title": "2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서",
+     "source": "뉴스N연합",
+     "link": "https://www.newsyonhap.com/news/143150",
+     "time": "2026-12-19T09:33:32+09:00",
+     "summary": "IMO MEPC 85(2026.11.30~12.4)에서 GFI 계산방식, 준수 가격 상한, ZNZ 인센티브 등 핵심 요소에 의견 접근이 이뤄졌고, 2029년 발효·2030년 1월 1일 첫 준수 기간이 제시됐다. 세부 수치와 인센티브 규모는 미확정이며 ISWG-GHG 24는 2027년 3월 31일, MEPC 86은 4월 8일 열린다. 선사는 2027~28년 발주·개조·용선 계약부터 새 규제를 반영해야 한다."
+    },
+    {
+     "title": "\"무탄소 전환 흐름 역행\" 해수부 LNG 선박 지원 도마",
+     "source": "뉴스펭귄",
+     "link": "https://www.newspenguin.com/news/articleView.html?idxno=22520",
+     "time": "2026-12-19T07:39:19+09:00",
+     "summary": "기후솔루션은 해양수산부가 친환경인증선박 보급지원사업에서 LNG 추진선에도 보조금을 주는 것을 비판하며 무탄소연료 선박 중심으로 개편을 촉구했다. MEPC 85에서는 NZF를 유지·지연·완화·폐지하자는 안이 맞서며 영국·호주 등은 시행 1년 연기, 라이베리아·사우디·미국은 탄소요금 폐지를 제안했다. 2025년 인도된 암모니아·메탄올 추진 가능선 59척 중 한국 건조는 26척(44%)이다."
+    }
+   ]
+  },
+  {
+   "name": "항만·물류",
+   "icon": "🏗️",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "\"사우디 항구에서 모두 떠나라”…후티, 홍해 항구 공격 경고해",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154035",
+     "time": "2026-12-20T10:39:00+09:00",
+     "summary": "예멘 후티 반군이 사우디의 라스 이사항 공격에 대한 보복으로 제다항 등 홍해 연안 사우디 항구 전체를 공격하겠다고 위협하며 선사에 선박 철수를 요구했다. 실제 공격 여부는 확인되지 않았으나, 현실화하면 기항 회피와 항로 조정으로 홍해 해상물류에 차질이 예상된다."
+    },
+    {
+     "title": "부산항, '피지컬 AI 항만' 전환 본격화…하정우 국가AI전략위 부위원장 현장 점검",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154029",
+     "time": "2026-12-20T09:28:01+09:00",
+     "summary": "하정우 국가AI전략위 부위원장이 15일 부산항 신항 7부두 자동화 현장을 점검하고 Port-AX, 공공 AI 데이터센터, K-ECS 사업을 논의하는 기업 간담회를 열었다. 부산항만공사는 크레인·AGV·TOS를 AI로 연계하는 지능형 항만 전환과 국산 장비 적용 확대를 추진한다."
+    },
+    {
+     "title": "부산항 영도크루즈터미널 보안검색시설 확충…대형 크루즈선 입항 증가 대응",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154028",
+     "time": "2026-12-20T09:19:24+09:00",
+     "summary": "부산항만공사가 대형 크루즈선 입항 증가에 따른 보안검색 병목을 해소하려고 영도크루즈터미널에 모듈러 공법의 보안검색시설을 신축해 2027년 2월까지 완공한다. 길이 약 9m 모듈 19개로 513㎡ 규모이며, 필요 시 해체·이전도 가능하다."
+    },
+    {
+     "title": "여수광양항만공사, 광양항 3-2단계 자동화 컨테이너부두 운영사 모집",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73649",
+     "time": "2026-12-19T18:10:17+09:00",
+     "summary": "여수광양항만공사가 2029년 상반기 개장 목표인 광양항 3-2단계 자동화 컨테이너부두 운영사를 내년 1월 26일까지 40일간 모집한다. 4개 선석·안벽 1,300m 규모로 국산 QC 8기, ARMGC 32기, AGV 44대와 AI 통합운영시스템을 도입하며, 임대조건을 조정해 입찰 여건을 개선했다."
+    },
+    {
+     "title": "\"북극항로 경제효과 부산 전역으로 확산해야\"…부산진구의회 결의안 채택",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154017",
+     "time": "2026-12-19T08:55:00+09:00",
+     "summary": "부산진구의회가 17일 북극항로 거점도시 조성의 경제효과를 부산 전역으로 확산하도록 정부와 부산시에 지원대책을 촉구하는 결의안을 만장일치로 채택했다. 선박금융·해상보험·물류정보 등 연관산업 육성과 지역 중소기업 참여 확대, 전문인력 양성을 요구했다."
+    },
+    {
+     "title": "BPA, 영도 크루즈터미널 출입국 검역시설 확대",
+     "source": "현대해양",
+     "link": "https://www.hdhy.co.kr/news/articleView.html?idxno=35889",
+     "time": "2026-12-19T05:04:39+09:00",
+     "summary": "부산항만공사가 5,000명 이상 대형 크루즈선 기항 증가로 생긴 보안검색 병목에 대응해 영도 크루즈터미널의 출입국·검역시설(CIQ)을 확충한다. 공사 기간 단축을 위해 모듈러 건축공법을 적용할 예정이다."
+    },
+    {
+     "title": "북극항로 개척 본격화…정예 극지 해기사 매년 20명 양성",
+     "source": "현대해양",
+     "link": "https://www.hdhy.co.kr/news/articleView.html?idxno=35890",
+     "time": "2026-12-19T04:11:11+09:00",
+     "summary": "한성숙 국무총리가 17일 제1차 북극항로위원회를 주재해 부산항 북항과 진해신항을 거점으로 한 북극항로 개척 계획을 논의했다. 극지 해기사를 매년 20명 양성하고, 금융위는 동남권투자공사 출자액 500억 원을 2027년 본예산에 반영할 예정이다."
+    },
+    {
+     "title": "경주~울산 국도 7호선 6차로 확장·경주~포항 고속도로 신설, 국가계획 동시 반영",
+     "source": "스트레이트뉴스",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318121",
+     "time": "2026-12-20T10:23:42+09:00",
+     "summary": "경주시는 국도 7호선 울산~외동 모화 2.6㎞ 6차로 확장(427억 원)과 경주~포항 고속도로 신설(31.2㎞, 2조 334억 원)이 국가 도로계획에 반영됐다고 밝혔다. 산단 통근·화물차 정체 해소와 항만 물류 및 동남권 경제권 확장 효과가 기대된다."
+    },
+    {
+     "title": "LNG 설계기술 역량…가스기술공사, 친환경 항만시장 정조준",
+     "source": "에너지타임즈",
+     "link": "https://www.energytimes.kr/news/articleView.html?idxno=71852",
+     "time": "2026-12-20T07:18:00+09:00",
+     "summary": "한국가스기술공사가 LNG 저장탱크 설계 역량을 바탕으로 LNG 벙커링, CCUS, 청정수소·암모니아 등 탄소중립 항만 인프라 시장 진출을 확대한다. 부산항과 울산항을 거점으로 삼아 평택·광양·인천 등으로 넓히고, 2029년까지 액체수소 저장탱크 설계도 추진한다."
+    },
+    {
+     "title": "부산역-북항 보행데크, 환승센터 단차 해소 조정안 확정",
+     "source": "비건뉴스",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=426020",
+     "time": "2026-12-20T05:54:02+09:00",
+     "summary": "부산역과 북항 친수공원, 국제여객터미널을 잇는 보행데크의 환승센터 구간에서 3m 이상 단차가 문제가 되어 법원 조정이 10월 17일 확정됐다. 조정안은 사업자의 단차 해소와 건축변경허가 전 공사 중단을 담고 있으며, 단차 개선이 완료된 것은 아니다."
+    }
+   ]
+  },
+  {
+   "name": "조선·선박금융",
+   "icon": "🚢",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "HD현대삼호-오픈AI, 조선업 AX 협력",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334545",
+     "time": "2026-12-20T10:56:48+09:00",
+     "summary": ""
+    },
+    {
+     "title": "한화오션, 해양플랜트 매출 반토막 위기…5년 수주 공백 돌파구 찾나",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154023",
+     "time": "2026-12-19T13:25:00+09:00",
+     "summary": "한화오션의 에너지플랜트(EPU) 매출이 5년 넘는 대형 FPSO 수주 공백으로 2026년 3조2,726억원에서 2027년 1조5,347억원으로 53.1% 줄 전망이다. 나미비아 비너스 FPSO(약 30억 달러)는 FID 지연으로 불확실하며, FLNG 재진입과 신사업을 추진 중이나 실적 연결에는 시간이 걸릴 것으로 보인다."
+    },
+    {
+     "title": "KR·현대해상·비즐리, 선박 사이버보험 협력",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334542",
+     "time": "2026-12-19T10:24:08+09:00",
+     "summary": ""
+    },
+    {
+     "title": "국립인천해양박물관, 제항승람 해제본 발간",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334535",
+     "time": "2026-12-19T09:59:57+09:00",
+     "summary": ""
+    },
+    {
+     "title": "HD한국조선해양, HD현대중공업의 등급전망 ‘긍정적(Positive)’으로 변경",
+     "source": "쉬핑뉴스넷",
+     "link": "https://www.shippingnewsnet.com/news/articleView.html?idxno=73655",
+     "time": "2026-12-19T08:55:45+09:00",
+     "summary": "한국기업평가가 HD한국조선해양과 HD현대중공업의 등급(AA-) 전망을 '안정적'에서 '긍정적'으로 올렸다. 9월 누계 매출 25.4조원, 영업이익 4.4조원과 순현금 10.7조원, 수주잔고 85.5조원(3년치)이 근거다. 엔진·특수선 경쟁력도 반영됐으나 중국 LNG선 경쟁 심화는 변수다."
+    },
+    {
+     "title": "해수부, 부산시·금융기관 등과 1,000억원 규모의 ‘해양수도권 육성 지원 펀드’ 공식 출범",
+     "source": "메가충청뉴스",
+     "link": "https://www.megaccnews.com/news/articleView.html?idxno=25947",
+     "time": "2026-12-20T12:01:39+09:00",
+     "summary": "해수부가 부산시, 해양진흥공사, 자산관리공사, BNK금융과 21일 부산에서 1,000억원 규모 '해양수도권 육성 지원 펀드' 출범식과 MOU를 연다. 해진공 300억·캠코 200억원은 중소·중견 해운사 선박금융 등 조선·해양 산업에, 부산시 200억·BNK 300억원은 부산 기업에 투자한다. 내년 초부터 지원하며 울산·경남으로 확대할 계획이다."
+    },
+    {
+     "title": "해양수도권 육성에 1000억원 투입…정부·지자체·민간 ‘맞손’",
+     "source": "데일리안",
+     "link": "https://www.dailian.co.kr/news/view/1729261/%ED%95%B4%EC%96%91%EC%88%98%EB%8F%84%EA%B6%8C-%EC%9C%A1%EC%84%B1-1000%EC%96%B5%EC%9B%90-%ED%88%AC%EC%9E%85%EC%A0%95%EB%B6%80-2026",
+     "time": "2026-12-20T11:01:00+09:00",
+     "summary": "정부·지자체·민간이 1,000억원 규모 해양수도권 육성 지원 펀드를 조성해 21일 부산에서 출범식과 MOU를 연다. 500억원은 해진공(300억)·캠코(200억)가 출자해 중소·중견 해운사 선박금융 등에, 500억원은 부산시·BNK금융이 출자해 부산 스타트업·중소기업에 쓰인다. 내년 초 지원을 시작하고 울산·경남으로 넓힐 예정이다."
+    },
+    {
+     "title": "'해양수도권 육성' 1천억원 펀드 출범…해운업·부산 기업 지원",
+     "source": "매일경제 마켓",
+     "link": "https://stock.mk.co.kr/news/view/1220664",
+     "time": "2026-12-20T11:00:06+09:00",
+     "summary": "'해양수도권 육성' 1천억원 규모 펀드가 출범해 해운업과 부산 기업을 지원한다는 내용이다. 본문 일부만 확인되어 세부 내용은 확인할 수 없다."
+    },
+    {
+     "title": "부산 해양수도권 육성에 1000억원 민관 투자 펀드 조성",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261219_0003915977",
+     "time": "2026-12-20T11:00:00+09:00",
+     "summary": "부산 해양수도권 육성을 위해 1,000억원 규모의 민관 투자 펀드가 조성됐다는 기사다. 가져온 본문에는 펀드 관련 내용이 없어 세부 사항은 확인되지 않는다."
+    },
+    {
+     "title": "[해양수도 1년②] \"북극항로 '첫 왕복' 성공적\"···화물·선박·경제성 등 내년 상업화 검증 돌입",
+     "source": "서울파이낸스",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646222",
+     "time": "2026-12-20T09:00:00+09:00",
+     "summary": "'팬스타 아크로호'가 8월 부산을 출항해 50일 만인 10월 11일 북극항로 왕복을 마쳤으나 귀항 화물 확보와 환경규제, 비용 문제가 숙제로 남았다. 17일 북극항로 특별법이 시행됐고 해수부는 내년 예산을 1,212억원(420억원 증액)으로 편성해 선종을 다양화한 시범운항으로 상업화를 검증한다. 쇄빙·내빙선 신조에는 척당 최대 110억원을 지원한다."
+    }
+   ]
+  },
+  {
+   "name": "Global Shipping",
+   "icon": "🌏",
+   "lang": "en",
+   "items": [
+    {
+     "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+     "time": "2026-12-20T11:39:09+09:00",
+     "summary": "사우디 주도 연합군이 후티 장악 항구 라스이사로 향하던 선박 3척을 허가 없는 영해 진입과 유엔 검증 우회 혐의로 조치했다. 후티는 사우디 홍해 항만에 대한 공격을 경고하며 직원과 선박의 즉시 대피를 촉구했다. 9월 후티가 홍해 연안을 장악한 뒤 바브엘만데브 인근 긴장이 커지고 있다.",
+     "title_ko": "예멘 후티, 라스이사 작전 이후 사우디 항만 공격 위협"
+    },
+    {
+     "title": "Greek shipowner Alberta Shipmanagement expands containership orderbook",
+     "source": "Container News",
+     "link": "https://container-news.com/greek-shipowner-alberta-shipmanagement-expands-containership-orderbook/",
+     "time": "2026-12-20T11:00:48+09:00",
+     "summary": "",
+     "title_ko": "그리스 선주 알베르타 십매니지먼트, 컨테이너선 발주잔량 확대"
+    },
+    {
+     "title": "Greek owner Centrofin doubles MR tanker newbuilding acquisitions with latest resale deal",
+     "source": "www.rivieramm.com",
+     "link": "https://www.rivieramm.com/lead-stories-brand/greek-owner-centrofin-doubles-mr-tanker-newbuilding-acquisitions-with-latest-resale-deal-90485",
+     "time": "2026-12-20T07:53:20+09:00",
+     "summary": "그리스 센트로핀이 중국 저장푸화가 발주한 2026년 건조 5만 542DWT MR2 탱커를 재매입 방식으로 인수해 MR2 신조 인수가 2척이 됐다. MR 재매매 가격은 6,000만~6,400만 달러로 추정된다. 올해 MR 신조 발주는 10월 말 기준 190척으로 탱커 선종 중 최다다.",
+     "title_ko": "그리스 센트로핀, 최근 재매매 계약으로 MR 탱커 신조 인수 두 배로 늘려"
+    },
+    {
+     "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+     "time": "2026-12-20T03:55:49+09:00",
+     "summary": "미 재무부 해외자산통제국(OFAC)이 이란산 원유를 이라크산으로 위장해 밀매한 혐의로 2025년 9월 제재한 바빌론 네비게이션 등 6개 회사와 유조선 9척을 제재 목록에서 제외했다. 해제 사유는 공개되지 않았다.",
+     "title_ko": "미 재무부, 6개 회사와 유조선 9척 제재 해제"
+    },
+    {
+     "title": "Tanker Market Down in November",
+     "source": "Hellenic Shipping News",
+     "link": "https://www.hellenicshippingnews.com/tanker-market-down-in-november/",
+     "time": "2026-12-19T07:03:20+09:00",
+     "summary": "11월 유조선 시장 운임이 전월 대비 하락했다. VLCC는 평균 17% 내렸으나 전년 동월의 6배 이상이며, 수에즈막스는 56%, 아프라막스 지중해 항로는 54% 하락했다. 청정유조선 운임도 싱가포르-극동 22%, 지중해 9% 내렸지만 5년 범위를 웃돌았다.",
+     "title_ko": "11월 유조선 시장 하락"
+    },
+    {
+     "title": "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues",
+     "source": "TradeWinds News",
+     "link": "https://www.tradewindsnews.com/ship-management/us-sanctions-ship-managers-agent-customs-broker-and-vlgc-as-economic-fury-continues/2-1-2091485",
+     "time": "2026-12-19T05:49:56+09:00",
+     "summary": "미 국무부가 이란산 원유·석유화학제품 운송 혐의로 선박관리회사 2곳, 대리점, 통관업자, VLGC 1척을 제재했다. 대이란 '이코노믹 퓨리' 작전이 선박 서비스 제공업체로 확대되고 있다.",
+     "title_ko": "미국, '이코노믹 퓨리' 지속하며 선박관리사·대리점·통관업자·VLGC 제재"
+    },
+    {
+     "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+     "time": "2026-12-19T03:59:29+09:00",
+     "summary": "그리스 선박관리사 인터유니티 매니지먼트가 탱커 Symi호의 유성 폐기물 불법 배출과 오일기록부 허위 기재를 인정해 벌금 200만 달러와 4년 보호관찰을 선고받았다. 기관사들이 유수분리기를 우회해 오염물을 배출했고, 허위 기록부를 미 해안경비대에 제시했다.",
+     "title_ko": "그리스 탱커 운영사, 유성 폐기물 배출 은폐로 200만 달러 벌금"
+    },
+    {
+     "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+     "time": "2026-12-19T03:49:19+09:00",
+     "summary": "아메리칸 라인메탈과 탬파항만청이 GMF140 프리깃함 건조를 위한 플로리다 조선소 추진 양해각서를 체결했다. 미 해군의 설계 선정과 조달 결정을 전제로 하며, 최소 1,700개 일자리가 창출될 전망이다. 해군 발주는 아니며 사업비와 일정은 공개되지 않았다.",
+     "title_ko": "라인메탈, 미 해군 선정을 전제로 탬파 프리깃 조선소 추진"
+    },
+    {
+     "title": "IMO approves revised CTU Code to strengthen cargo packing safety",
+     "source": "safety4sea",
+     "link": "https://safety4sea.com/imo-approves-revised-ctu-code-to-strengthen-cargo-packing-safety/",
+     "time": "2026-12-19T02:19:56+09:00",
+     "summary": "국제해사기구(IMO)가 화물 포장 안전을 강화하기 위한 개정 CTU 코드를 승인했다. 제공된 본문은 대부분 사이트 메뉴와 다른 기사 제목이어서 구체적인 개정 내용은 확인되지 않는다.",
+     "title_ko": "IMO, 화물 포장 안전 강화 위한 개정 CTU 코드 승인"
+    },
+    {
+     "title": "Biggest open flag states threaten to block LRIT reforms in major IMO protest",
+     "source": "Lloyd's List",
+     "link": "https://www.lloydslist.com/LL1159654/Biggest-open-flag-states-threaten-to-block-LRIT-reforms-in-major-IMO-protest",
+     "time": "2026-12-19T01:45:13+09:00",
+     "summary": "상위 3대 개방형 선적국이 IMO에서 막강한 투표권을 활용해 새로 채택된 LRIT 개편안의 발효를 막겠다고 위협하고 있다. 이들의 저지 가능 여부가 IMO 외교에 큰 영향을 미칠 전망이다. 본문은 구독자 전용이라 세부 내용은 확인되지 않는다.",
+     "title_ko": "최대 개방형 선적국들, IMO서 LRIT 개편 저지 위협하며 강력 반발"
+    }
+   ]
+  },
+  {
+   "name": "관심 회사",
+   "icon": "🏢",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "HMM, 공정거래 'AA' 등급 획득",
+     "source": "한국해운신문",
+     "link": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334540",
+     "time": "2026-12-19T10:05:17+09:00",
+     "summary": ""
+    },
+    {
+     "title": "팬오션·CNC…선사들 아시아역내 선복 확대",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/news/article.html?no=32160",
+     "time": "2026-12-20T08:21:27+09:00",
+     "summary": "팬오션은 7월 중단했던 한중 NBS 서비스를 12월 말 재개해 653TEU급 지용호로 부산~광양~닝보~상하이를 운항한다. CNC는 내년 1월 NV8 신설과 CSE 개편에 나서고, COSCO도 3316TEU급 선박을 추가 투입했다. 1~10월 아시아역내 물동량은 4427만 TEU로 약 7% 늘었고, 10월 운임은 TEU당 115달러로 약 42% 올랐다."
+    },
+    {
+     "title": "해운주 전반 약세…KSS해운 1%대 하락, HMM 0.6%대 내림",
+     "source": "CBC뉴스",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637708",
+     "time": "2026-12-19T13:10:00+09:00",
+     "summary": "18일 해운주가 일제히 약세였다. KSS해운은 1.71% 내린 10,370원, HMM은 0.66% 내린 22,750원, 팬오션은 0.78% 내린 5,060원에 마감했다. 흥아해운·대한해운·STX그린로지스는 0.2% 이내 소폭 하락했다."
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "headline": "컨테이너 유럽향 운임 급등 속 내년 선복과잉 경고, 이란·후티 리스크 지속",
+  "sections": [
+   {
+    "name": "해운 시황·운임",
+    "points": [
+     {
+      "text": "드류리 WCI는 6% 오른 FEU당 4,609달러로 3주 연속 상승했고 로테르담·제노바향은 15% 올랐다.",
+      "refs": [
+       1,
+       7
+      ]
+     },
+     {
+      "text": "MSC·CMA CGM은 1월 아시아~북유럽 FEU당 7,000달러 FAK를, 머스크는 PSS 2,000달러를 발표했다.",
+      "refs": [
+       7
+      ]
+     },
+     {
+      "text": "BIMCO는 2027~28년 역대 최대 인도와 수에즈 복귀로 컨선 수급이 크게 완화될 것으로 전망했다.",
+      "refs": [
+       3,
+       5
+      ]
+     },
+     {
+      "text": "VLCC 운임은 10월 정점 이후 하락했으나 2025년 평균 대비 여전히 높은 수준이다.",
+      "refs": [
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "name": "선박관리·안전·선원",
+    "points": [
+     {
+      "text": "흑해에서 상선 3척이 드론 공격을 받아 유조선 화재와 튀르키예 선장 실종이 발생했다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "미국이 이란 석유 운송망의 선박관리업체 2곳과 해운대리점 등 12곳을 추가 제재했다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "이란 PGSA는 승인 없이 호르무즈를 통과한 선박이 12월 31일까지 시정하면 특별 심사하겠다고 밝혔다.",
+      "refs": [
+       3,
+       9
+      ]
+     },
+     {
+      "text": "HMM오션서비스가 선장에게 월 1,703만원 이상을 제시했으나 주요 선사 초급 해기사 채용은 15% 줄었다.",
+      "refs": [
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "name": "규제·환경(IMO)",
+    "points": [
+     {
+      "text": "IMO MEPC 85에서 GFI 등 핵심 요소에 의견 접근이 이뤄져 2029년 발효가 제시됐으나 세부 수치는 미확정이다.",
+      "refs": [
+       3,
+       4
+      ]
+     },
+     {
+      "text": "MEPC 86은 2027년 4월 8일 열리며, 선사는 2027~28년 발주·용선 계약부터 새 규제를 반영해야 한다.",
+      "refs": [
+       3
+      ]
+     },
+     {
+      "text": "e-메탄올은 t당 1,000달러 이상이고 그린 메탄올 공급은 올해 말 약 90만t에 그친다.",
+      "refs": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "name": "항만·물류",
+    "points": [
+     {
+      "text": "후티가 제다항 등 사우디 홍해 항구 공격을 경고하며 선사에 선박 철수를 요구해 홍해 물류 차질이 우려된다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "북극항로위원회가 극지 해기사 연 20명 양성과 동남권투자공사 출자 500억원 반영을 논의했다.",
+      "refs": [
+       7,
+       5
+      ]
+     },
+     {
+      "text": "여수광양항만공사가 광양항 3-2단계 자동화 부두 운영사를 내년 1월 26일까지 모집한다.",
+      "refs": [
+       4
+      ]
+     },
+     {
+      "text": "부산항은 AI 기반 항만 전환을 추진하고 영도크루즈터미널 보안검색시설을 2027년 2월까지 완공한다.",
+      "refs": [
+       2,
+       3,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "name": "조선·선박금융",
+    "points": [
+     {
+      "text": "해수부 등이 1,000억원 해양수도권 펀드를 21일 출범하며 절반은 중소·중견 해운사 선박금융에 쓴다.",
+      "refs": [
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     {
+      "text": "한화오션은 대형 FPSO 수주 공백으로 에너지플랜트 매출이 2027년 53.1% 줄 전망이다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "한국기업평가가 HD한국조선해양과 HD현대중공업의 등급 전망을 긍정적으로 상향했다.",
+      "refs": [
+       5
+      ]
+     },
+     {
+      "text": "북극항로 특별법이 시행됐고 해수부는 내년 예산 1,212억원으로 상업화를 검증한다.",
+      "refs": [
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Global Shipping",
+    "points": [
+     {
+      "text": "미국이 이란산 원유 운송 관련 선박관리사·대리점 등을 제재하는 한편 일부 회사와 유조선 9척은 제재에서 제외했다.",
+      "refs": [
+       4,
+       6
+      ]
+     },
+     {
+      "text": "11월 유조선 시장은 VLCC 17%, 수에즈막스 56% 하락했으나 전반적으로 높은 수준이다.",
+      "refs": [
+       5
+      ]
+     },
+     {
+      "text": "그리스 인터유니티가 유성 폐기물 불법 배출과 오일기록부 허위 기재로 벌금 200만 달러를 선고받았다.",
+      "refs": [
+       7
+      ]
+     },
+     {
+      "text": "후티가 사우디 홍해 항만 공격을 경고하며 직원과 선박의 즉시 대피를 촉구했다.",
+      "refs": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "name": "관심 회사",
+    "points": [
+     {
+      "text": "팬오션은 12월 말 한중 NBS 서비스를 재개하고 CNC는 1월 NV8을 신설해 아시아역내 선복을 늘린다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "18일 해운주가 약세여서 HMM은 0.66% 내린 22,750원, 팬오션은 0.78% 내린 5,060원에 마감했다.",
+      "refs": [
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "checkpoints": [
+   "이란 관련 선박관리업체·대리점 제재가 확대되고 있어 거래 상대방과 호르무즈 통항 이력을 점검하세요.",
+   "흑해 드론 공격과 후티의 사우디 홍해 항만 위협으로 해당 해역 항로, 기항 및 선원 안전 계획을 재점검하세요.",
+   "IMO 온실가스 규제 세부안이 미확정이므로 2027~28년 발주·개조·용선 계약에 규제 변수를 반영하세요."
+  ],
+  "indices": [
+   {
+    "name": "WCI",
+    "value": "4,609달러/FEU",
+    "change": "+6%",
+    "note": "드류리 종합지수"
+   },
+   {
+    "name": "IACI",
+    "value": "1,542달러/FEU",
+    "change": "+1%",
+    "note": "드류리 아시아역내"
+   }
+  ]
+ }
+}
