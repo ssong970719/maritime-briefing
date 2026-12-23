@@ -58,8 +58,12 @@ def fetch_bodies(d):
     return bodies
 
 
+def is_en(it, sec):
+    return it.get("lang", sec.get("lang", "ko")) == "en"
+
+
 def needs_work(it, sec):
-    return not it.get("summary") or (sec.get("lang") == "en" and not it.get("title_ko"))
+    return not it.get("summary") or (is_en(it, sec) and not it.get("title_ko"))
 
 
 def section_prompt(s, bodies):
@@ -70,7 +74,7 @@ def section_prompt(s, bodies):
         body = bodies.get(id(it), "")
         if len(body) < 150:
             body = "(본문을 가져오지 못함)"
-        parts.append(f"### {n}. {it['title']} ({it['source']})\n{body}")
+        parts.append(f"### {n}. {'[영어 기사] ' if is_en(it, s) else ''}{it['title']} ({it['source']})\n{body}")
     return f"""너는 한국 해운회사(선박관리회사) 실무자를 위한 뉴스 편집자다.
 아래는 '{s['name']}' 분야 기사들의 제목과 본문 일부다.
 
@@ -78,10 +82,10 @@ def section_prompt(s, bodies):
 
 각 기사를 한국어 2~3문장(합쳐서 150자 안팎)으로 요약한다. 누가·무엇을·숫자·영향을 중심으로 쓰고,
 본문에 없는 내용은 지어내지 않는다. 본문을 가져오지 못한 기사는 요약을 빈 문자열로 둔다.
-영어 기사도 한국어로 요약한다.{' 또한 모든 기사의 영어 제목을 자연스러운 한국어 제목으로 번역해 title_ko 에 넣는다(본문이 없어도 번역).' if s.get('lang') == 'en' else ''}
+영어 기사도 한국어로 요약한다.{' 또한 [영어 기사] 표시가 붙은 기사는 영어 제목을 자연스러운 한국어 제목으로 번역해 title_ko 에 넣는다(본문이 없어도 번역). 한국어 기사는 title_ko 를 넣지 않는다.' if any(is_en(it, s) for it in s['items']) else ''}
 
 반드시 아래 JSON 하나만 출력한다(설명·코드블록 없이):
-{{"articles": [{{"n": 1, "summary": "..."{', "title_ko": "..."' if s.get('lang') == 'en' else ''}}}]}}"""
+{{"articles": [{{"n": 1, "summary": "..."{', "title_ko": "..."' if any(is_en(it, s) for it in s['items']) else ''}}}]}}"""
 
 
 def overview_prompt(d):
@@ -162,7 +166,7 @@ def main():
     bodies = fetch_bodies(d)
 
     def do_section(s):
-        if all(not needs_work(it, s) or (len(bodies.get(id(it), "")) < 150 and s.get("lang") != "en")
+        if all(not needs_work(it, s) or (len(bodies.get(id(it), "")) < 150 and not is_en(it, s))
                for it in s["items"]):
             return s["name"], None
         try:

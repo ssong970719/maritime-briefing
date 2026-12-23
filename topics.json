@@ -1,274 +1,360 @@
 {
- "title": "오늘의 해운 브리핑",
- "hours": 36,
- "keep_days": 400,
- "exclude_sources": [
-  "Vietnam.vn",
-  "gCaptain Forum"
- ],
- "sections": [
-  {
-   "name": "해운 시황·운임",
-   "icon": "📈",
-   "lang": "ko",
-   "max": 10,
-   "queries": [
-    "해운 운임",
-    "BDI 벌크선",
-    "SCFI 컨테이너 운임",
-    "탱커 운임"
-   ],
-   "require": [
-    "운임",
-    "해운",
-    "선사",
-    "HMM",
-    "벌크",
-    "컨테이너",
-    "탱커",
-    "유조선",
-    "BDI",
-    "SCFI",
-    "물동량",
-    "용선"
-   ]
-  },
-  {
-   "name": "선박관리·안전·선원",
-   "icon": "⚓",
-   "lang": "ko",
-   "max": 10,
-   "queries": [
-    "선박관리",
-    "해양사고 선박",
-    "선원 해운",
-    "항만국통제 PSC"
-   ],
-   "require": [
-    "선박",
-    "선원",
-    "해양사고",
-    "선장",
-    "PSC",
-    "항만국",
-    "좌초",
-    "충돌",
-    "침몰",
-    "화재",
-    "해기사",
-    "승선",
-    "예인"
-   ]
-  },
-  {
-   "name": "규제·환경(IMO)",
-   "icon": "🌱",
-   "lang": "ko",
-   "max": 10,
-   "queries": [
-    "IMO 해운 규제",
-    "해운 탄소 배출",
-    "선박 친환경 연료"
-   ],
-   "require": [
-    "IMO",
-    "선박",
-    "해운",
-    "탄소",
-    "배출",
-    "연료",
-    "LNG",
-    "암모니아",
-    "메탄올",
-    "ETS",
-    "CII",
-    "EEXI",
-    "탈탄소",
-    "OCCS"
-   ]
-  },
-  {
-   "name": "항만·물류",
-   "icon": "🏗️",
-   "lang": "ko",
-   "max": 10,
-   "queries": [
-    "부산항",
-    "인천항",
-    "항만 물류"
-   ],
-   "require": [
-    "항",
-    "물류",
-    "터미널",
-    "컨테이너",
-    "부두",
-    "선석"
-   ]
-  },
-  {
-   "name": "조선·선박금융",
-   "icon": "🚢",
-   "lang": "ko",
-   "max": 10,
-   "queries": [
-    "조선 수주",
-    "선박금융",
-    "신조선 발주"
-   ],
-   "require": [
-    "조선",
-    "선박",
-    "발주",
-    "신조",
-    "MRO",
-    "선대",
-    "LNG선",
-    "컨테이너선",
-    "중공업",
-    "해양",
-    "선박금융"
-   ]
-  },
-  {
-   "name": "Global Shipping",
-   "icon": "🌏",
-   "lang": "en",
-   "max": 10,
-   "queries": [
-    "shipping freight rates",
-    "ship management",
-    "IMO shipping regulation",
-    "tanker market",
-    "site:splash247.com",
-    "site:gcaptain.com"
-   ],
-   "require": [
-    "ship",
-    "freight",
-    "tanker",
-    "vessel",
-    "IMO",
-    "port",
-    "container",
-    "bulk",
-    "capesize",
-    "maritime",
-    "charter"
-   ]
-  },
-  {
-   "name": "관심 회사",
-   "icon": "🏢",
-   "lang": "ko",
-   "max": 10,
-   "queries": [
-    "남성해운",
-    "고려해운",
-    "장금상선",
-    "흥아라인",
-    "동영해운",
-    "천경해운",
-    "팬오션",
-    "HMM 해운",
-    "SK해운",
-    "에이치라인해운"
-   ],
-   "require": [
-    "남성해운",
-    "고려해운",
-    "장금상선",
-    "흥아",
-    "동영해운",
-    "천경해운",
-    "팬오션",
-    "HMM",
-    "SK해운",
-    "에이치라인"
-   ],
-   "per_keyword_max": 2
-  }
- ],
- "priority_sources": [
-  "해사신문",
-  "코리아쉬핑가제트",
-  "쉬핑가제트",
-  "해양한국",
-  "쉬핑뉴스넷",
-  "해운신문",
-  "현대해양",
-  "카고뉴스",
-  "물류신문",
-  "Splash247",
-  "gCaptain",
-  "Lloyd's List",
-  "TradeWinds",
-  "Hellenic Shipping News",
-  "Seatrade Maritime",
-  "Safety4Sea",
-  "Offshore Energy",
-  "Container News",
-  "Shipping Telegraph",
-  "Riviera"
- ],
- "market": [
-  {
-   "name": "원/달러",
-   "symbol": "KRW=X",
-   "fmt": "{:,.1f}",
-   "unit": "원"
-  },
-  {
-   "name": "원/유로",
-   "symbol": "EURKRW=X",
-   "fmt": "{:,.1f}",
-   "unit": "원"
-  },
-  {
-   "name": "원/100엔",
-   "symbol": "JPYKRW=X",
-   "mult": 100,
-   "fmt": "{:,.1f}",
-   "unit": "원"
-  },
-  {
-   "name": "브렌트유",
-   "symbol": "BZ=F",
-   "fmt": "{:,.2f}",
-   "unit": "$"
-  }
- ],
- "deadlines": [
-  {
-   "date": "2027-01-01",
-   "name": "2027년 선원 최저임금 적용",
-   "note": "월 279만4250원(3.7%↑)"
-  },
-  {
-   "date": "2027-01-31",
-   "name": "FuelEU Maritime 2026년 보고서 검증기관 제출",
-   "note": "(EU)"
-  },
-  {
-   "date": "2027-03-31",
-   "name": "IMO DCS·EU MRV 2026년 배출 보고 제출",
-   "note": "(IMO/EU)"
-  },
-  {
-   "date": "2027-06-30",
-   "name": "FuelEU 적합증서(DoC) 선상 비치",
-   "note": "(EU)"
-  },
-  {
-   "date": "2027-09-30",
-   "name": "EU ETS 2026년 배출량 100% 배출권 제출",
-   "note": "(EU, 2025년분은 70%)"
-  },
-  {
-   "date": "2030-01-01",
-   "name": "FuelEU 온실가스 집약도 감축 2% → 6%",
-   "note": "(EU)"
-  }
- ],
- "per_source_max": 4
+  "title": "오늘의 해운 브리핑",
+  "hours": 36,
+  "keep_days": 400,
+  "exclude_sources": [
+    "Vietnam.vn",
+    "gCaptain Forum"
+  ],
+  "sections": [
+    {
+      "name": "해운 시황·운임",
+      "icon": "📈",
+      "lang": "ko",
+      "max": 12,
+      "queries": [
+        "해운 운임",
+        "BDI 벌크선",
+        "SCFI 컨테이너 운임",
+        "탱커 운임"
+      ],
+      "require": [
+        "운임",
+        "해운",
+        "선사",
+        "HMM",
+        "벌크",
+        "컨테이너",
+        "탱커",
+        "유조선",
+        "BDI",
+        "SCFI",
+        "물동량",
+        "용선"
+      ],
+      "en": {
+        "max": 8,
+        "queries": [
+          "shipping freight rates",
+          "tanker market",
+          "dry bulk market capesize",
+          "container freight rates",
+          "site:hellenicshippingnews.com"
+        ],
+        "require": [
+          "freight",
+          "rate",
+          "tanker",
+          "bulk",
+          "capesize",
+          "container",
+          "charter",
+          "market",
+          "BDI",
+          "VLCC",
+          "shipping"
+        ]
+      }
+    },
+    {
+      "name": "선박관리·안전·선원",
+      "icon": "⚓",
+      "lang": "ko",
+      "max": 12,
+      "queries": [
+        "선박관리",
+        "해양사고 선박",
+        "선원 해운",
+        "항만국통제 PSC"
+      ],
+      "require": [
+        "선박",
+        "선원",
+        "해양사고",
+        "선장",
+        "PSC",
+        "항만국",
+        "좌초",
+        "충돌",
+        "침몰",
+        "화재",
+        "해기사",
+        "승선",
+        "예인"
+      ],
+      "en": {
+        "max": 8,
+        "queries": [
+          "ship management",
+          "maritime casualty vessel",
+          "seafarers welfare",
+          "port state control detention",
+          "site:safety4sea.com",
+          "site:gcaptain.com"
+        ],
+        "require": [
+          "ship",
+          "vessel",
+          "seafarer",
+          "crew",
+          "casualty",
+          "collision",
+          "grounding",
+          "fire",
+          "PSC",
+          "detention",
+          "maritime",
+          "safety"
+        ]
+      }
+    },
+    {
+      "name": "규제·환경(IMO)",
+      "icon": "🌱",
+      "lang": "ko",
+      "max": 12,
+      "queries": [
+        "IMO 해운 규제",
+        "해운 탄소 배출",
+        "선박 친환경 연료"
+      ],
+      "require": [
+        "IMO",
+        "선박",
+        "해운",
+        "탄소",
+        "배출",
+        "연료",
+        "LNG",
+        "암모니아",
+        "메탄올",
+        "ETS",
+        "CII",
+        "EEXI",
+        "탈탄소",
+        "OCCS"
+      ],
+      "en": {
+        "max": 8,
+        "queries": [
+          "IMO shipping regulation",
+          "shipping decarbonisation",
+          "EU ETS shipping",
+          "FuelEU Maritime",
+          "IMO net-zero framework"
+        ],
+        "require": [
+          "IMO",
+          "emission",
+          "decarbon",
+          "ETS",
+          "FuelEU",
+          "fuel",
+          "LNG",
+          "ammonia",
+          "methanol",
+          "CII",
+          "regulation",
+          "net-zero",
+          "carbon"
+        ]
+      }
+    },
+    {
+      "name": "항만·물류",
+      "icon": "🏗️",
+      "lang": "ko",
+      "max": 12,
+      "queries": [
+        "부산항",
+        "인천항",
+        "항만 물류"
+      ],
+      "require": [
+        "항",
+        "물류",
+        "터미널",
+        "컨테이너",
+        "부두",
+        "선석"
+      ],
+      "en": {
+        "max": 8,
+        "queries": [
+          "port congestion",
+          "container terminal",
+          "Red Sea shipping Suez",
+          "global supply chain shipping"
+        ],
+        "require": [
+          "port",
+          "terminal",
+          "congestion",
+          "Suez",
+          "Red Sea",
+          "Panama",
+          "supply chain",
+          "container",
+          "logistics"
+        ]
+      }
+    },
+    {
+      "name": "조선·선박금융",
+      "icon": "🚢",
+      "lang": "ko",
+      "max": 12,
+      "queries": [
+        "조선 수주",
+        "선박금융",
+        "신조선 발주"
+      ],
+      "require": [
+        "조선",
+        "선박",
+        "발주",
+        "신조",
+        "MRO",
+        "선대",
+        "LNG선",
+        "컨테이너선",
+        "중공업",
+        "해양",
+        "선박금융"
+      ],
+      "en": {
+        "max": 8,
+        "queries": [
+          "newbuilding orders shipyard",
+          "ship finance",
+          "ship recycling",
+          "site:splash247.com"
+        ],
+        "require": [
+          "newbuild",
+          "order",
+          "shipyard",
+          "finance",
+          "recycl",
+          "vessel",
+          "LNG carrier",
+          "fleet",
+          "shipbuild"
+        ]
+      }
+    },
+    {
+      "name": "관심 회사",
+      "icon": "🏢",
+      "lang": "ko",
+      "max": 20,
+      "queries": [
+        "남성해운",
+        "고려해운",
+        "장금상선",
+        "흥아라인",
+        "동영해운",
+        "천경해운",
+        "팬오션",
+        "HMM 해운",
+        "SK해운",
+        "에이치라인해운"
+      ],
+      "require": [
+        "남성해운",
+        "고려해운",
+        "장금상선",
+        "흥아",
+        "동영해운",
+        "천경해운",
+        "팬오션",
+        "HMM",
+        "SK해운",
+        "에이치라인"
+      ],
+      "per_keyword_max": 3
+    }
+  ],
+  "priority_sources": [
+    "해사신문",
+    "코리아쉬핑가제트",
+    "쉬핑가제트",
+    "해양한국",
+    "쉬핑뉴스넷",
+    "해운신문",
+    "현대해양",
+    "카고뉴스",
+    "물류신문",
+    "Splash247",
+    "gCaptain",
+    "Lloyd's List",
+    "TradeWinds",
+    "Hellenic Shipping News",
+    "Seatrade Maritime",
+    "Safety4Sea",
+    "Offshore Energy",
+    "Container News",
+    "Shipping Telegraph",
+    "Riviera"
+  ],
+  "market": [
+    {
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "fmt": "{:,.1f}",
+      "unit": "원"
+    },
+    {
+      "name": "원/유로",
+      "symbol": "EURKRW=X",
+      "fmt": "{:,.1f}",
+      "unit": "원"
+    },
+    {
+      "name": "원/100엔",
+      "symbol": "JPYKRW=X",
+      "mult": 100,
+      "fmt": "{:,.1f}",
+      "unit": "원"
+    },
+    {
+      "name": "브렌트유",
+      "symbol": "BZ=F",
+      "fmt": "{:,.2f}",
+      "unit": "$"
+    }
+  ],
+  "deadlines": [
+    {
+      "date": "2027-01-01",
+      "name": "2027년 선원 최저임금 적용",
+      "note": "월 279만4250원(3.7%↑)"
+    },
+    {
+      "date": "2027-01-31",
+      "name": "FuelEU Maritime 2026년 보고서 검증기관 제출",
+      "note": "(EU)"
+    },
+    {
+      "date": "2027-03-31",
+      "name": "IMO DCS·EU MRV 2026년 배출 보고 제출",
+      "note": "(IMO/EU)"
+    },
+    {
+      "date": "2027-06-30",
+      "name": "FuelEU 적합증서(DoC) 선상 비치",
+      "note": "(EU)"
+    },
+    {
+      "date": "2027-09-30",
+      "name": "EU ETS 2026년 배출량 100% 배출권 제출",
+      "note": "(EU, 2025년분은 70%)"
+    },
+    {
+      "date": "2030-01-01",
+      "name": "FuelEU 온실가스 집약도 감축 2% → 6%",
+      "note": "(EU)"
+    }
+  ],
+  "per_source_max": 4
 }

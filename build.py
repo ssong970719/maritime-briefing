@@ -67,38 +67,53 @@ def collect():
     cutoff = now - timedelta(hours=CONFIG.get("hours", 36))
     seen = []
     sections = []
-    for sec in CONFIG["sections"]:
+    pri = [norm(x) for x in CONFIG.get("priority_sources", [])]
+
+    def gather(queries, lang, name):
         pool = []
-        for q in sec["queries"]:
+        for q in queries:
             try:
-                pool += fetch_rss(q, sec.get("lang", "ko"))
+                pool += [dict(x, lang=lang) for x in fetch_rss(q, lang)]
             except Exception as e:
-                print(f"  ! {sec['name']} / {q}: {e}", file=sys.stderr)
-        pri = [norm(x) for x in CONFIG.get("priority_sources", [])]
+                print(f"  ! {name} / {q}: {e}", file=sys.stderr)
         pool.sort(key=lambda x: (any(p and p in norm(x["source"]) for p in pri), x["time"]), reverse=True)
+        return pool
+
+    def pick(pool, req, limit, kmax=None, already=()):
         picked = []
         for it in pool:
             if datetime.fromisoformat(it["time"]) < cutoff:
                 continue
             if any(norm(x) in norm(it["source"]) for x in CONFIG.get("exclude_sources", [])):
                 continue
-            req = sec.get("require", [])
             if req and not any(k.lower() in it["title"].lower() for k in req):
                 continue
             if any(similar(it["title"], s) for s in seen):
                 continue
-            if sum(x["source"] == it["source"] for x in picked) >= CONFIG.get("per_source_max", 4):
+            if sum(x["source"] == it["source"] for x in list(already) + picked) >= CONFIG.get("per_source_max", 4):
                 continue
-            kmax = sec.get("per_keyword_max")
             if kmax and req:
                 hit = [k for k in req if k.lower() in it["title"].lower()]
                 if hit and all(sum(k.lower() in x["title"].lower() for x in picked) >= kmax for k in hit):
                     continue
             seen.append(it["title"])
             picked.append(it)
-            if len(picked) >= sec.get("max", 6):
+            if len(picked) >= limit:
                 break
-        print(f"  {sec['name']}: {len(pool)}건 중 {len(picked)}건")
+        return picked
+
+    for sec in CONFIG["sections"]:
+        lang = sec.get("lang", "ko")
+        pool = gather(sec["queries"], lang, sec["name"])
+        picked = pick(pool, sec.get("require", []), sec.get("max", 6), sec.get("per_keyword_max"))
+        n_ko = len(picked)
+        en = sec.get("en")   # 해외 기사 설정: {"queries": [...], "require": [...], "max": n}
+        n_en_pool = 0
+        if en:
+            en_pool = gather(en["queries"], "en", sec["name"] + "(해외)")
+            n_en_pool = len(en_pool)
+            picked += pick(en_pool, en.get("require", []), en.get("max", 4), None, picked)
+        print(f"  {sec['name']}: 국내 {len(pool)}건 중 {n_ko}건" + (f", 해외 {n_en_pool}건 중 {len(picked) - n_ko}건" if en else ""))
         picked.sort(key=lambda x: (any(p and p in norm(x["source"]) for p in pri), x["time"]), reverse=True)
         sections.append({"name": sec["name"], "icon": sec.get("icon", ""), "lang": sec.get("lang", "ko"),
                          "items": picked})
@@ -217,7 +232,7 @@ def article_list(items):
     return "<ol>" + "".join(
         f'<li><a href="{e(it["link"])}" target="_blank" rel="noopener">{e(it.get("title_ko") or it["title"])}</a>'
         + (f'<span class="orig">{e(it["title"])}</span>' if it.get("title_ko") else "") +
-        f'<span class="m">{e(it["source"])} · {datetime.fromisoformat(it["time"]).strftime("%m/%d %H:%M")}</span>'
+        f'<span class="m">{"🌏 " if it.get("lang") == "en" else ""}{e(it["source"])} · {datetime.fromisoformat(it["time"]).strftime("%m/%d %H:%M")}</span>'
         + (f'<details><summary>요약 보기</summary><p>{e(it["summary"])}</p></details>' if it.get("summary") else "")
         + '</li>'
         for it in items) + "</ol>"
