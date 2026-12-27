@@ -1,0 +1,906 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27T13:29+09:00",
+ "market": [
+  {
+   "name": "원/달러",
+   "value": 1332.78,
+   "prev": 1336.25,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/유로",
+   "value": 1425.2,
+   "prev": 1430.510009765625,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "원/100엔",
+   "value": 821.0000000000001,
+   "prev": 827.1548271179199,
+   "fmt": "{:,.1f}",
+   "unit": "원"
+  },
+  {
+   "name": "브렌트유",
+   "value": 87.94,
+   "prev": 90.6500015258789,
+   "fmt": "{:,.2f}",
+   "unit": "$"
+  }
+ ],
+ "sections": [
+  {
+   "name": "해운 시황·운임",
+   "icon": "📈",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "cargo-partner joins CTL network to expand European road freight connectivity",
+     "source": "Container News",
+     "link": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/",
+     "time": "2026-12-27T06:00:52+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "cargo-partner, CTL 네트워크 합류해 유럽 도로화물 연결망 확대"
+    },
+    {
+     "title": "Iran News Today: Strait of Hormuz Tensions Rise as Oil Tanker Incidents Raise Global Concerns",
+     "source": "theopenpress.in",
+     "link": "https://theopenpress.in/article/iran-news-today-strait-of-hormuz-oil-tanker-tensions",
+     "time": "2026-12-27T13:17:00+09:00",
+     "lang": "en",
+     "summary": "이란군은 호르무즈 해협 제한구역에서 유조선 여러 척이 기뢰에 부딪혀 불탔다고 주장했으나 모두 독립 검증되지는 않았다. 위험이 커지면 선사의 보험·보안 비용이 늘 수 있다.",
+     "title_ko": "이란 정세: 유조선 사고에 호르무즈 해협 긴장 고조, 국제사회 우려"
+    },
+    {
+     "title": "Yearender: Global oil markets brace for 2027 surplus after turbulent year",
+     "source": "Philippine News Agency",
+     "link": "https://www.pna.gov.ph/article/yearender-global-oil-markets-brace-for-2027-surplus-after-turbulent-year",
+     "time": "2026-12-27T11:11:57+09:00",
+     "lang": "en",
+     "summary": "주요 에너지 기관들은 중동 공급 회복으로 2027년 유가가 내릴 것으로 본다. 브렌트유는 12월 17일 배럴당 89.34달러로 전년 대비 49% 높고, 11월 걸프 원유 수출은 전쟁 전보다 28% 적다.",
+     "title_ko": "연말 결산: 격동의 한 해 보낸 세계 석유시장, 2027년 공급 과잉 대비"
+    },
+    {
+     "title": "Warship spotted off Cuba, tanker planes land in Florida: Is US preparing for military action against the island nation?",
+     "source": "Livemint",
+     "link": "https://www.livemint.com/news/us-news/warship-spotted-off-cuba-tanker-planes-land-in-florida-is-us-preparing-for-military-action-against-the-island-nation-11798335016933.html",
+     "time": "2026-12-27T10:43:51+09:00",
+     "lang": "en",
+     "summary": "미 해군 함정이 쿠바 해안 약 12km 앞에서 포착되고 공중급유기 최소 22대가 플로리다로 이동했다. 미국의 대쿠바 군사행동 우려가 커지는 가운데, 도미니카공화국은 쿠바행 연료 선박을 압류했다.",
+     "title_ko": "쿠바 앞바다에 군함, 플로리다엔 급유기… 미국, 군사행동 준비하나"
+    },
+    {
+     "title": "박정석 해운협회장 “경영 불확실성 지속…새해 산업경쟁력 강화 총력”",
+     "source": "아시아투데이",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010459",
+     "time": "2026-12-27T09:57:24+09:00",
+     "lang": "ko",
+     "summary": ""
+    },
+    {
+     "title": "글로벌 컨테이너 운임 5주 연속 상승… 유럽 노선 강세",
+     "source": "브릿지경제",
+     "link": "https://www.viva100.com/article/20261227500100",
+     "time": "2026-12-27T09:34:00+09:00",
+     "lang": "ko",
+     "summary": "SCFI가 3881.20으로 1.79% 올라 5주 연속 상승했다. 유럽 노선은 FEU당 5195달러로 6.9% 뛰었고 미주는 1%대 올랐다. 1월 중순 이후 선사 할인으로 상승세가 꺾일 수 있다는 전망도 있다."
+    },
+    {
+     "title": "SCFI 5주 연속 상승…유럽·남미항로 상승 주도",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/news/article.html?no=32240",
+     "time": "2026-12-27T08:19:31+09:00",
+     "lang": "ko",
+     "summary": "25일 SCFI는 3881.20으로 5주 연속 상승했다. 북유럽 노선은 FEU당 5195달러(6.91%↑), 남미 동안은 TEU당 6527달러(21.75%↑)로 급등했으며 춘절 전 선적 수요가 영향을 준 것으로 풀이된다."
+    },
+    {
+     "title": "Cheaper Freight, Costlier Surprises: Seven Dates That Will Decide Shipping and Ports in 2027",
+     "source": "Portogente",
+     "link": "https://portogente.com.br/noticias/transporte-logistica/118338-cheaper-freight-costlier-surprises-seven-dates-that-will-decide-shipping-and-ports-in-2027",
+     "time": "2026-12-27T06:43:08+09:00",
+     "lang": "en",
+     "summary": "2027년 컨테이너 운임은 하락이 예상되며, 제네타는 스팟 운임이 올해 3분기보다 약 30% 낮아질 것으로 봤다. 발주잔량은 기존 선대의 48.1%인 1680만TEU로 사상 최대다.",
+     "title_ko": "운임은 싸지고 돌발변수는 커진다: 2027년 해운·항만 좌우할 7개 날짜"
+    },
+    {
+     "title": "ZIM Integrated Shipping Services (ZIM) Gains A Reprieve From The US China Tariff Pause",
+     "source": "Simply Wall St",
+     "link": "https://simplywall.st/stocks/us/transportation/nyse-zim/zim-integrated-shipping-services/news/zim-integrated-shipping-services-zim-gains-a-reprieve-from-t",
+     "time": "2026-12-27T06:10:01+09:00",
+     "lang": "en",
+     "summary": "미·중 관세 유예로 태평양 항로 비중이 있는 ZIM은 일시적으로 숨통이 트였다. 다만 관세·무역정책에 실적이 크게 좌우되는 구조와 선복 증가에 따른 운임 압박은 부담으로 지적된다.",
+     "title_ko": "ZIM, 미·중 관세 유예로 한숨 돌려"
+    },
+    {
+     "title": "LNG Market To Remain Tight In 2027 Despite Supply Gains- Report",
+     "source": "LEADERSHIP Newspapers",
+     "link": "https://leadership.ng/lng-market-to-remain-tight-in-2027-despite-supply-gains-report/",
+     "time": "2026-12-27T04:41:01+09:00",
+     "lang": "en",
+     "summary": "미국 수출 확대에도 2027년 LNG 시장은 빠듯할 전망이다. 세계 공급량은 4억4200만~4억6000만t으로 예상되며, 유럽의 재고 보충과 아시아 수요 증가로 화물 확보 경쟁이 치열해질 전망이다.",
+     "title_ko": "보고서 \"공급 늘어도 2027년 LNG 시장 빠듯\""
+    },
+    {
+     "title": "Russian LNG tankers rush to EU before new sanctions take effect - Bloomberg",
+     "source": "RBC-Ukraine",
+     "link": "https://newsukraine.rbc.ua/news/russian-lng-tankers-rush-to-eu-before-new-1798308151.html",
+     "time": "2026-12-27T03:25:35+09:00",
+     "lang": "en",
+     "summary": "1월 1일 러시아산 LNG 해상 반입 금지를 앞두고 야말 LNG 운반선들이 EU 도착을 서두르고 있다. 이후 물량은 아시아·튀르키예 등으로 향하나, 선박 부족으로 일부는 몇 주간 묶일 수 있다.",
+     "title_ko": "러시아 LNG선, 새 제재 발효 전 EU로 서둘러 이동"
+    },
+    {
+     "title": "박정석 해운협회장 \"AI·친환경 전환으로 해운산업 경쟁력 강화\"",
+     "source": "지디넷코리아",
+     "link": "https://zdnet.co.kr/view/?no=20261226004358",
+     "time": "2026-12-26T09:00:02+09:00",
+     "lang": "ko",
+     "summary": "박정석 해운협회장은 신년사에서 2027년 컨테이너 선복이 9.5% 늘어 운임 하락 압력이 커질 것으로 전망했다. 협회는 불황 대비 금융·중소선사 지원과 LNG·원유 국적선 수송 확대를 추진한다."
+    },
+    {
+     "title": "컨테이너 운임 내년 25% 하락 전망",
+     "source": "중소기업신문",
+     "link": "https://www.smedaily.co.kr/news/articleView.html?idxno=368029",
+     "time": "2026-12-26T09:00:00+09:00",
+     "lang": "ko",
+     "summary": "트레드링스는 2027년 컨테이너 스팟 운임이 올해보다 평균 약 25% 하락할 것으로 전망했다. 물동량은 3%, 유효선복은 9% 안팎 늘고, 수에즈 복귀 속도에 따라 하락폭은 10~35%로 갈릴 수 있다."
+    }
+   ]
+  },
+  {
+   "name": "선박관리·안전·선원",
+   "icon": "⚓",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "진도 해상 디엘앰버호·뉴챌린지호 충돌…벙커C유 422㎘ 유출 추정",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154197",
+     "time": "2026-12-27T10:51:00+09:00",
+     "lang": "ko",
+     "summary": "진도 동거차도 남쪽 해상에서 디엘앰버호와 뉴챌린지호가 충돌해 벙커C유 약 422㎘가 유출된 것으로 추산됐다. 해경은 뉴챌린지호 선장과 디엘앰버호 3등항해사를 입건했고 방제 3단계를 발령했다."
+    },
+    {
+     "title": "Senator Kelly Throws U.S. Maritime Industry a Lifeline - gCaptain",
+     "source": "gCaptain",
+     "link": "https://gcaptain.com/op-ed-senator-kelly-throws-u-s-maritime-industry-a-lifeline-lets-seize-it/?subscriber=true&goal=0_f50174ef03-609abdeee2-170615268&mc_cid=609abdeee2&mc_eid=df7bf54f56",
+     "time": "2026-12-26T18:45:35+09:00",
+     "lang": "en",
+     "summary": "마크 켈리 미 상원의원은 국가해양의 날 연설에서 해운·조선업 재건을 촉구했다. 국제항로 미국 선적선은 1986년 약 400척에서 80척으로 줄어 중국(약 5,500척)과 격차가 크다며 재정 지원과 규제 개혁을 제안했다.",
+     "title_ko": "켈리 상원의원, 미국 해운산업에 구명줄을 던지다"
+    },
+    {
+     "title": "Strait of Hormuz Latest News: Iran Claims More Tankers Hit Mines as Shipping Stays Far Below Normal Levels",
+     "source": "International Business Times Australia",
+     "link": "https://www.ibtimes.com.au/iran-fifth-tanker-fire-strait-hormuz-shipping-restricted-1881990",
+     "time": "2026-12-27T10:34:18+09:00",
+     "lang": "en",
+     "summary": "이란은 호르무즈 해협 인근에서 유조선들이 기뢰에 피격됐다고 주장했으나 독립적 확인은 없고 미군은 부인해 왔다. 최근 일주일 식별 통항은 하루 평균 7.4회로 전쟁 전 84.8회를 크게 밑돈다.",
+     "title_ko": "호르무즈 해협 최신 동향: 이란 \"유조선 추가 기뢰 피격\" 주장…통항은 여전히 평시 크게 밑돌아"
+    },
+    {
+     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "source": "WSLS",
+     "link": "https://www.wsls.com/news/2026/12/26/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
+     "time": "2026-12-27T08:59:12+09:00",
+     "lang": "en",
+     "summary": "도미니카공화국 당국이 쿠바행 코모로 선적 MV GRACE호에서 컨테이너 10개에 실린 디젤 7만 갤런을 압수했다. 화물 허위 표기 정황이 있어 밀수 혐의로 조사 중이며 미 당국 2곳이 검사를 지원했다.",
+     "title_ko": "도미니카공화국, 쿠바행 선박에서 디젤 7만 갤런 압수"
+    },
+    {
+     "title": "White House says U.S. warships near Cuba are on 'training exercises'",
+     "source": "WGCU",
+     "link": "https://www.wgcu.org/top-story/2026-12-26/white-house-says-u-s-warships-near-cuba-are-training-exercises",
+     "time": "2026-12-27T08:05:00+09:00",
+     "lang": "en",
+     "summary": "미국은 쿠바 인근에 나타난 군함들이 해상 차단·인명 구조 등을 포함한 훈련의 일환이라고 설명했다. 병원선 컴포트호도 인근에서 목격됐으며, 미국의 군사개입 가능성을 둘러싼 긴장이 커지고 있다.",
+     "title_ko": "백악관 \"쿠바 인근 미 군함은 '훈련' 중\""
+    },
+    {
+     "title": "U.S. Warplane Strikes and Disables Cargo Ship in Gulf of Oman During Iran Blockade",
+     "source": "Army Recognition",
+     "link": "https://www.armyrecognition.com/news/navy-news/2026/u-s-warplane-strikes-and-disables-cargo-ship-in-gulf-of-oman-during-iran-blockade",
+     "time": "2026-12-27T05:47:08+09:00",
+     "lang": "en",
+     "summary": "미 군용기가 12월 22일 오만만에서 대이란 해상봉쇄를 뚫으려던 파나마 선적 화물선 Ken G호를 타격해 추진장치를 무력화했다. 선원 부상은 없었으며, 7월 이후 선박 175척을 회항시키고 8척을 무력화했다.",
+     "title_ko": "미 군용기, 대이란 봉쇄 중 오만만에서 화물선 타격해 무력화"
+    },
+    {
+     "title": "Alang ship recycling yards move closer to EU approval, marking first for a non-OECD country",
+     "source": "DD News",
+     "link": "https://ddnews.gov.in/en/alang-ship-recycling-yards-move-closer-to-eu-approval-marking-first-for-a-non-oecd-country/",
+     "time": "2026-12-27T03:45:21+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "인도 알랑 선박 재활용 조선소, EU 승인에 한발 더…비OECD 국가 최초 전망"
+    },
+    {
+     "title": "A 90,000-ton vessel off Cuba: U.S. military movements amid tensions with Havana",
+     "source": "Zona Militar",
+     "link": "https://www.zona-militar.com/en/2026/12/26/a-90000-ton-vessel-off-cuba-u-s-military-movements-amid-tensions-with-havana/",
+     "time": "2026-12-27T02:05:00+09:00",
+     "lang": "en",
+     "summary": "미 원정해상기지함 '우디 윌리엄스'(만재 9만t)가 헬기를 싣고 쿠바 북부 해안에서 목격됐다. 공중급유기 최소 19대의 이동 정황도 공개출처정보로 전해졌으나 잠정치이며, 함정의 구체적 임무는 공개되지 않았다.",
+     "title_ko": "쿠바 앞바다의 9만t급 함정: 아바나와의 긴장 속 미군 움직임"
+    },
+    {
+     "title": "US Warship Near Cuba: 5 Things You Need To Know About Rising Tensions",
+     "source": "LEADERSHIP Newspapers",
+     "link": "https://leadership.ng/us-warship-near-cuba-5-things-you-need-to-know-about-rising-tensions/",
+     "time": "2026-12-27T00:57:20+09:00",
+     "lang": "en",
+     "summary": "12월 24일 크루즈 승객들이 쿠바 북부 해안 약 12㎞ 앞에서 미 함정 '우디 윌리엄스'를 목격했다. 미군은 카리브해에서 해상·상륙 훈련을 확인했으나, 군사작전과의 연관성은 확인하지 않았다.",
+     "title_ko": "쿠바 인근 미 군함: 고조되는 긴장에 대해 알아야 할 5가지"
+    },
+    {
+     "title": "진도 앞바다 선박 충돌로 벙커C유 약 422㎘ 유출 추정…해경 \"26일 현재 오염 피해 신고 없어\"",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://www.newscenterkorea.com/news/articleView.html?idxno=3621",
+     "time": "2026-12-26T23:10:03+09:00",
+     "lang": "ko",
+     "summary": "해경은 진도 해상 충돌로 벙커C유 약 422㎘가 유출된 것으로 추정했다. 파손 부위 임시 봉쇄와 오일펜스 설치를 마쳤으며 26일 현재 오염 피해 신고는 없으나, 양식장 영향은 계속 확인해야 한다."
+    },
+    {
+     "title": "진도 선박 충돌로 벙커C유 422㎘ 누출...선장·항해사 입건",
+     "source": "YTN",
+     "link": "https://m.ytn.co.kr/news_view.amp.php?param=0115_202612262300198906",
+     "time": "2026-12-26T23:00:00+09:00",
+     "lang": "ko",
+     "summary": "성탄절 진도 해상 선박 충돌로 벙커C유 약 422㎘가 누출된 것으로 추산됐다. 해경은 N호 선장과 D호 3등항해사를 입건했으며, 반경 9.3㎞ 내 어장·양식장 32곳의 피해 여부를 감시 중이다."
+    },
+    {
+     "title": "진도 화물선 충돌 기름 유출...해경, 양측 선박 관계자 입건...사고 경위 조사",
+     "source": "M이코노미뉴스",
+     "link": "https://www.m-economynews.com/news/article.html?no=74830",
+     "time": "2026-12-26T15:42:23+09:00",
+     "lang": "ko",
+     "summary": "D호의 파손 탱크에서 벙커C유 645㎘ 중 약 422㎘가 유출된 것으로 추산됐다. 해경은 양 선박 관계자를 입건했으며, 선내 잔량 약 1만2,000㎘를 빼낸 뒤 복구할 예정이다."
+    },
+    {
+     "title": "진도해상 선박 사고‥60대 선장 등 2명 입건",
+     "source": "MBC 뉴스",
+     "link": "https://imnews.imbc.com/news/2026/society/article/10003291_36918.html",
+     "time": "2026-12-26T15:22:22+09:00",
+     "lang": "ko",
+     "summary": "목포해경은 진도 해상 충돌로 벙커C유 422㎘를 유출한 혐의로 60대 선장과 20대 3등항해사를 입건했다. VDR과 항적을 분석 중이며, 현재까지 어장·양식장 피해 신고는 없다."
+    },
+    {
+     "title": "동해해경청, 2022년 이후 겨울철 기상악화로 인한 대형 인명피해 해양사고 없어.. 선박대피·이동명령 발령으로 사전예방 시스템 정착",
+     "source": "뉴스데일리",
+     "link": "https://www.newsdaily.kr/news/articleView.html?idxno=264309",
+     "time": "2026-12-26T14:16:09+09:00",
+     "lang": "ko",
+     "summary": "동해해경청은 풍랑경보 예상에 따라 먼바다 어선 32척에 올겨울 두 번째 선박대피명령을 내렸다. 2024년 이후 누적 8회 발령했으며, 2022년 이후 겨울철 대형 인명피해 사고는 없었다."
+    },
+    {
+     "title": "李대통령, 진도 해상 선박 충돌에 \"해양오염 방지 총력\" 지시",
+     "source": "머니투데이",
+     "link": "https://www.mt.co.kr/politics/2026/12/25/2026122508273891493",
+     "time": "2026-12-26T13:01:55+09:00",
+     "lang": "ko",
+     "summary": "이재명 대통령은 진도 해상 선박 충돌과 관련해 가용 자원을 총동원해 오염 확산을 막으라고 지시했다. 방제 인력의 안전과 어민 사전 연락도 당부했으며, 두 선박 승선원 35명은 인명피해가 없었다."
+    },
+    {
+     "title": "해경, ‘선박 충돌·기름 유출’ 화물선 선장·유조선 항해사 입건",
+     "source": "전남일보|진일보",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098537",
+     "time": "2026-12-26T12:39:05+09:00",
+     "lang": "ko",
+     "summary": "목포해경은 N호 선장과 D호 3등항해사를 해양환경관리법 위반 혐의로 입건했다. 파공은 가로 5m·세로 6.8m로 당초보다 컸고, 유출량 422㎘는 1차 추정치로 추가 확인할 예정이다."
+    },
+    {
+     "title": "선박 흘수 조정해 연료 줄이는 트림 최적화",
+     "source": "비건뉴스",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=430647",
+     "time": "2026-12-26T11:37:32+09:00",
+     "lang": "ko",
+     "summary": "트림 최적화는 적재와 밸러스트를 조정해 선박 저항과 연료 사용을 줄이는 방법이다. IMO 자료상 대다수 선종은 주기관 연료 0.5~2% 절감이 가능하나, 안전·설계 요건을 함께 고려해야 한다."
+    },
+    {
+     "title": "진도 해상 선박사고 이틀째, 기름오염 관찰 안 돼",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/amp/view/PYH20261226019000054",
+     "time": "2026-12-26T11:37:17+09:00",
+     "lang": "ko",
+     "summary": "한국해양서남부재난구조대와 해경이 26일 진도 조도면 해안에서 오염 여부를 점검했다. 선박 충돌·기름 누출 이틀째 오전까지 인접 해안과 양식장에서 오염 피해는 확인되지 않았다."
+    },
+    {
+     "title": "전남광주통합특별시 진도군 04시20분 진도군 조도면 동거차도 인근해상에서 선박충돌사고가 발생하여 해양오염이 우려되는 상황",
+     "source": "스페셜타임스",
+     "link": "http://www.specialtimes.co.kr/news/articleView.html?idxno=502549",
+     "time": "2026-12-26T08:04:22+09:00",
+     "lang": "ko",
+     "summary": "진도군은 25일 새벽 동거차도 인근 선박 충돌로 해양오염이 우려된다는 재난문자를 26일 발송했다. 연안 마을과 어촌계에는 기름을 발견하면 군에 신고해 달라고 요청했다."
+    },
+    {
+     "title": "진도 동거차도 해상 선박 충돌로 벙커C유 유출…전남광주시 “방제·어업 피해 총력”",
+     "source": "브레이크뉴스",
+     "link": "https://www.breaknews.com/1264171",
+     "time": "2026-12-26T02:34:00+09:00",
+     "lang": "ko",
+     "summary": "전남광주통합특별시는 진도 해상 충돌에 따른 벙커C유 유출에 대응해 해안 예찰과 양식어장 보호를 강화하고 있다. 필요시 방제자원을 지원하고 재난안전대책본부 가동도 검토한다."
+    }
+   ]
+  },
+  {
+   "name": "규제·환경(IMO)",
+   "icon": "🌱",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "울산 선박 수출 4배 뛰었지만…엔진·부품은 42% 감소",
+     "source": "잉크뉴스",
+     "link": "https://www.inknews.kr/news/articleView.html?idxno=3868",
+     "time": "2026-12-26T13:15:15+09:00",
+     "lang": "ko",
+     "summary": "올해 11월 울산의 완성 선박 수출액은 10억7,100만 달러로 306.7% 늘었습니다. 반면 선박용 엔진·부품 수출은 대중국 수출 부진으로 42% 감소해 수출시장 다변화와 지원이 필요한 상황입니다."
+    },
+    {
+     "title": "파력발전·원자력 선박·해저 거주지까지…해수부 미래 해양기술 총력",
+     "source": "Dosya Haber",
+     "link": "https://dosyahaber.com/post/ko-1ca289f2-17537384625129",
+     "time": "2026-12-26T08:22:00+09:00",
+     "lang": "ko",
+     "summary": "해양수산부가 파력발전·그린수소 실증, 심해광물 확보, 해저 거주기술 개발을 추진합니다. 선박해양플랜트연구소는 1만5천TEU급 원자력 컨테이너선 개념설계로 ABS 원칙승인을 받았습니다."
+    },
+    {
+     "title": "CNOOC Gas & Power Completes First LNG Bunkering at Guangzhou Haijia Terminal",
+     "source": "Xinde Marine News",
+     "link": "https://www.xindemarinenews.com/news/2136276505882570754",
+     "time": "2026-12-26T07:05:37+09:00",
+     "lang": "en",
+     "summary": "CNOOC Gas & Power가 12월 23일 광저우 Haijia 터미널에서 8,600CEU 자동차운반선에 LNG 약 1,700㎥를 공급했습니다. 이 터미널의 첫 LNG 벙커링으로, 광둥·홍콩·마카오 지역 연료 공급망이 확대됐습니다.",
+     "title_ko": "CNOOC Gas & Power, 광저우 Haijia 터미널서 첫 LNG 벙커링 완료"
+    },
+    {
+     "title": "Bahrain Needs Advanced Maritime Decarbonisation",
+     "source": "News of Bahrain",
+     "link": "https://www.newsofbahrain.com/en/article/bahrain-needs-advanced-maritime-decarbonisation",
+     "time": "2026-12-26T03:49:00+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "바레인, 선진적인 해운 탈탄소화 필요"
+    }
+   ]
+  },
+  {
+   "name": "항만·물류",
+   "icon": "🏗️",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "Western Australia confirms funding for the Kwinana bulk terminal redevelopment",
+     "source": "Container News",
+     "link": "https://container-news.com/western-australia-confirms-funding-for-the-kwinana-bulk-terminal-redevelopment/",
+     "time": "2026-12-27T12:30:19+09:00",
+     "lang": "en",
+     "summary": "서호주 정부가 콰이나나 벌크터미널 재개발 자금을 확정했다. 해상부문에 9,640만 달러, 육상부문에 3,800만 달러를 배정했으며 해상공사는 2028년 착수 예정이다.",
+     "title_ko": "서호주, 콰이나나 벌크터미널 재개발 자금 지원 확정"
+    },
+    {
+     "title": "SOGESTER reports up to 15% cargo turnover growth after terminal digitalisation",
+     "source": "Container News",
+     "link": "https://container-news.com/sogester-reports-up-to-15-cargo-turnover-growth-after-terminal-digitalisation/",
+     "time": "2026-12-27T01:00:54+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "SOGESTER, 터미널 디지털화 후 화물 처리 회전율 최대 15% 향상"
+    },
+    {
+     "title": "Port Authority of NY/NJ replaces deteriorated berth at Port Newark",
+     "source": "Container News",
+     "link": "https://container-news.com/port-authority-of-ny-nj-replaces-deteriorated-berth-at-port-newark/",
+     "time": "2026-12-26T17:00:02+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "뉴욕·뉴저지 항만청, 포트 뉴어크의 노후 선석 교체"
+    },
+    {
+     "title": "Port of Tauranga appoints new member to its board",
+     "source": "Container News",
+     "link": "https://container-news.com/port-of-tauranga-appoints-new-member-to-its-board/",
+     "time": "2026-12-26T14:30:08+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "타우랑가항, 신임 이사 선임"
+    },
+    {
+     "title": "Bay Terminal breakwater, dredging tenders likely in 2027",
+     "source": "Daily Times Of Bangladesh",
+     "link": "https://tob.news/bay-terminal-breakwater-dredging-tenders-likely-in-2027/",
+     "time": "2026-12-27T13:03:49+09:00",
+     "lang": "en",
+     "summary": "치타공항만청이 베이터미널 방파제·항로 준설 국제입찰을 2027년 추진한다. 1월 18일 업계 의견수렴 회의를 열며, 해상 인프라 사업비는 1,352억5,570만 타카로 추산된다.",
+     "title_ko": "베이터미널 방파제·준설 입찰, 2027년 실시 전망"
+    },
+    {
+     "title": "Bangladesh's Chittagong port tops 3.4 mn TEUs in 2026",
+     "source": "Fibre2Fashion",
+     "link": "https://www.fibre2fashion.com/news/textile-news/bangladesh-s-chittagong-port-tops-3-4-mn-teus-in-2026-316204-newsdetails.htm",
+     "time": "2026-12-27T12:30:49+09:00",
+     "lang": "en",
+     "summary": "방글라데시 치타공항이 올해 12월 23일까지 341만8,600TEU를 처리해 지난해 연간 실적을 9,531TEU 넘어섰다. 1~11월 물동량은 1.64% 늘었다.",
+     "title_ko": "방글라데시 치타공항, 2026년 물동량 340만TEU 돌파"
+    },
+    {
+     "title": "인천항만공사, 내항 재개발·골든하버 투자유치 전담 조직 신설",
+     "source": "뉴스1",
+     "link": "https://www.news1.kr/local/incheon/6399378",
+     "time": "2026-12-27T12:21:50+09:00",
+     "lang": "ko",
+     "summary": ""
+    },
+    {
+     "title": "₹221-crore berth upgrade, but same capacity? Here's what Kamarajar Port is really doing with the GCB-1",
+     "source": "The Week",
+     "link": "https://www.theweek.in/news/maritime/2026/12/26/kamarajar-port-modernises-gcb.html",
+     "time": "2026-12-27T11:48:40+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "22억1천만 루피 선석 개선에도 처리능력은 그대로? 카마라자르항 GCB-1의 실제 사업 내용"
+    },
+    {
+     "title": "인천항만공사, 새해 조직 손질…'미래사업단' 띄우고 AI 조직 신설",
+     "source": "아주경제",
+     "link": "https://www.ajunews.com/view/20261227113944510",
+     "time": "2026-12-27T11:42:05+09:00",
+     "lang": "ko",
+     "summary": "인천항만공사가 조직을 3본부·3처·17실에서 3본부·1단·3처·14실로 개편한다. 미래사업단과 AI 조직을 신설하고 사장 직속 경영혁신실로 재무구조 개선을 추진한다."
+    },
+    {
+     "title": "YGPA, 여수광양항 이용 활성화 나서..여수상의와 상생 업무협약",
+     "source": "한국정경신문",
+     "link": "https://kpenews.com/View.aspx?No=4375312",
+     "time": "2026-12-27T10:55:47+09:00",
+     "lang": "ko",
+     "summary": "여수광양항만공사가 지난 24일 여수상공회의소와 업무협약을 맺었다. 양 기관은 여수광양항 이용 활성화, 항만 연관산업 육성, 지역기업 상생에 협력한다."
+    },
+    {
+     "title": "인천 내항 1·8부두 재개발 19년 만에 첫 삽",
+     "source": "인천자치신문",
+     "link": "http://www.yeonsu.info/news/articleView.html?idxno=57612",
+     "time": "2026-12-27T10:47:27+09:00",
+     "lang": "ko",
+     "summary": "인천 내항 1·8부두 재개발이 시민 청원 19년 만에 착공했다. 2029년까지 6,371억 원을 들여 43만6,694㎡에 공원과 문화·관광 시설을 조성한다."
+    },
+    {
+     "title": "인천항만공사, 1·8부두 재개발 전담 '미래사업단' 신설 등 조직개편",
+     "source": "인천in 시민의 손으로 만드는 인터넷신문",
+     "link": "https://www.incheonin.com/news/articleView.html?idxno=123317",
+     "time": "2026-12-27T10:46:21+09:00",
+     "lang": "ko",
+     "summary": "인천항만공사가 3본부·1단·3처·14실 체제로 개편한다. 내항 재개발 등을 맡는 미래사업단과 경영혁신실, AX혁신실을 신설하고 유사 부서는 통합한다."
+    },
+    {
+     "title": "인천항만공사, 조직개편 단행…미래사업·AI 혁신에 역량 집중",
+     "source": "브릿지경제",
+     "link": "https://www.viva100.com/article/20261227500212",
+     "time": "2026-12-27T10:36:00+09:00",
+     "lang": "ko",
+     "summary": "인천항만공사가 내년 1월 1일 조직개편을 단행한다. 17실을 14실로 줄이고 미래사업단·경영혁신실·AX혁신실을 신설해 핵심사업, 재무건전성, AI 전환을 강화한다."
+    },
+    {
+     "title": "인천항만공사, '3본부·1단·3처·14실' 조직개편",
+     "source": "뉴시스",
+     "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261227_0003924660",
+     "time": "2026-12-27T10:33:31+09:00",
+     "lang": "ko",
+     "summary": "인천항만공사가 내년 1월부터 3본부·1단·3처·14실 체제로 바뀐다. 미래사업단은 내항 재개발과 골든하버 투자유치를, 경영혁신실은 재무구조 개선을 맡는다."
+    },
+    {
+     "title": "“북항부터 남항까지”…영도 봉래산 전망대 조망",
+     "source": "비건뉴스",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=431325",
+     "time": "2026-12-27T10:30:48+09:00",
+     "lang": "ko",
+     "summary": "해발 395m 영도 봉래산 정상의 전망대 두 곳에서는 부산 북항과 남항을 함께 조망할 수 있다. 부산항대교, 신선대부두, 남항대교, 묘박지 선박 불빛 등이 보인다."
+    },
+    {
+     "title": "인천항만공사, 2027년 1월 1일 조직개편…미래사업단·AX혁신실 신설",
+     "source": "여성종합뉴스",
+     "link": "https://womannews.net/detail.php?number=462075&thread=22r12r01",
+     "time": "2026-12-27T10:26:39+09:00",
+     "lang": "ko",
+     "summary": ""
+    },
+    {
+     "title": "인천항만공사, 핵심사업 실행력 강화와 지속가능 경영혁신을 위한 조직개편 단행",
+     "source": "인천타임스",
+     "link": "https://incheontimes.co.kr/article/6j5y_Q3I",
+     "time": "2026-12-27T10:18:24+09:00",
+     "lang": "ko",
+     "summary": "인천항만공사가 새해 1월 1일 대부서화 중심의 조직개편을 한다. 미래사업단·경영혁신실·AX혁신실을 신설하고 물류·해양·건설 관련 부서를 통합한다."
+    },
+    {
+     "title": "인천항만공사, 사장 직속 미래사업단 새로 만든다",
+     "source": "우리일보",
+     "link": "https://www.wooriilbo.com/news/article.html?no=103945",
+     "time": "2026-12-27T10:18:16+09:00",
+     "lang": "ko",
+     "summary": "인천항만공사가 다음 달 1일 사장 직속 미래사업단을 신설한다. 17실을 14실로 재편해 내항 재개발·골든하버에 역량을 모으고 조직 효율성을 높인다."
+    },
+    {
+     "title": "In a first, Karachi Port berths vessel with deepest-draft",
+     "source": "Dawn",
+     "link": "https://www.dawn.com/news/2054056/in-a-first-karachi-port-berths-vessel-with-deepest-draft",
+     "time": "2026-12-27T09:44:03+09:00",
+     "lang": "en",
+     "summary": "파키스탄 카라치항에 흘수 15.90m의 2만4,070TEU급 'MSC Micol'호가 접안해 최대 흘수 기록을 세웠다. 준설로 흘수 16m 선박까지 수용할 수 있게 됐다.",
+     "title_ko": "카라치항, 역대 최대 흘수 선박 첫 접안"
+    },
+    {
+     "title": "[북극항로 원년] ② 2027년 2∼3회 시범운항…\"해양수도권 육성\"",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/amp/view/AKR20261224082400051",
+     "time": "2026-12-27T07:01:02+09:00",
+     "lang": "ko",
+     "summary": "해수부는 내년 북극항로 시범운항을 2~3회로 늘리고 자동차운반선·벌크선도 투입한다. 올해 이달 초까지 북극항로 통과는 175건으로 지난해보다 70% 증가했다."
+    }
+   ]
+  },
+  {
+   "name": "조선·선박금융",
+   "icon": "🚢",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "내년 1분기 선박 수출 전망 ‘맑음’…친환경 LNG운반선 수요가 견인",
+     "source": "해사신문",
+     "link": "http://www.haesanews.com/news/articleView.html?idxno=154198",
+     "time": "2026-12-27T10:58:00+09:00",
+     "lang": "ko",
+     "summary": "무역협회 조사에서 내년 1분기 선박 수출전망지수는 127.4로, 15대 품목 중 3위였다. LNG운반선 등 친환경 선박 수요가 수출 여건 개선을 이끌 전망이다."
+    },
+    {
+     "title": "South Korea completes Arctic route trial, to expand vessels and routes next year",
+     "source": "재경일보",
+     "link": "https://news.jkn.co.kr/editions/english/post/1199649",
+     "time": "2026-12-27T10:05:04+09:00",
+     "lang": "en",
+     "summary": "팬스타 아크로호가 8~10월 북극항로 왕복 시범운항을 마쳤다. 정부는 2027년 운항을 2~3회로 늘리고 자동차운반선·벌크선 등으로 선종 다변화를 검토한다.",
+     "title_ko": "한국, 북극항로 시범운항 완료…내년 선박·항로 확대"
+    },
+    {
+     "title": "[초점] K-조선, 호황 지속 중이지만…거대한 中그림자 '성큼'",
+     "source": "뉴스워치",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82476",
+     "time": "2026-12-27T09:11:19+09:00",
+     "lang": "ko",
+     "summary": "조선 3사의 1~3분기 영업이익은 7조477억원으로 61.9% 늘었다. 그러나 올해 1~11월 수주 증가율은 중국 94%, 한국 26%로 LNG선에서도 추격이 거세다."
+    },
+    {
+     "title": "India’s Rs 69,725 cr push to become a top 10 shipbuilder by 2030. Two PSU stocks to watch",
+     "source": "The Financial Express",
+     "link": "https://www.financialexpress.com/market/stock-insights/indias-rs-69725-cr-push-to-become-a-top-10-shipbuilder-by-2030-two-psu-stocks-to-watch/4419996/",
+     "time": "2026-12-27T09:00:00+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "인도, 2030년 세계 10대 조선국 목표로 6,972억5천만 루피 투입…주목할 국영기업 2곳"
+    },
+    {
+     "title": "글로벌 잠수함 교체 바람에 K조선 30조 수주 기회 열린다",
+     "source": "머니투데이",
+     "link": "https://www.mt.co.kr/industry/2026/12/27/2026122407512147130",
+     "time": "2026-12-27T08:10:00+09:00",
+     "lang": "ko",
+     "summary": "내년 해외 잠수함 발주 규모가 30조원을 웃돌 것으로 예상된다. HD현대중공업과 한화오션은 페루·사우디·필리핀·그리스 등에서 수주 기회를 맞을 전망이다."
+    },
+    {
+     "title": "일감 넘치는 조선·적자 쌓이는 석화…한 달 새 갈린 신용등급, 내년에도 ‘냉온탕’ [비즈360]",
+     "source": "헤럴드경제",
+     "link": "https://biz.heraldcorp.com/article/10980173",
+     "time": "2026-12-27T06:30:00+09:00",
+     "lang": "ko",
+     "summary": "최근 한 달여간 조선·선박엔진 5개사의 신용등급·전망이 오른 반면 석화 3사는 등급이 내렸다. 신평사들은 내년에도 조선 우호, 석화 부정의 양극화를 예상했다."
+    },
+    {
+     "title": "Christmas tree disposal: Tips for safe recycling",
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://www.newsbreak.com/fox-9-minneapolis-st-paul-287734260/5092468797528-christmas-tree-disposal-tips-for-safe-recycling",
+     "time": "2026-12-27T02:55:54+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "크리스마스트리 처리: 안전한 재활용 요령"
+    },
+    {
+     "title": "Can you recycle Christmas wrapping paper? What to know before tossing holiday gift wrap",
+     "source": "wtsp.com",
+     "link": "https://www.wtsp.com/article/news/nation-world/can-you-recycle-christmas-wrapping-paper/507-f7204ed9-b00e-46da-9710-492574442f3c",
+     "time": "2026-12-27T00:44:00+09:00",
+     "lang": "en",
+     "summary": "",
+     "title_ko": "크리스마스 포장지, 재활용될까? 버리기 전에 알아둘 점"
+    },
+    {
+     "title": "코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924383",
+     "time": "2026-12-27T00:05:00+09:00",
+     "lang": "ko",
+     "summary": ""
+    },
+    {
+     "title": "India’s Maritime Self-Reliance: Shipping, Shipbuilding and Seafarer Challenges",
+     "source": "Vajiram & Ravi",
+     "link": "https://vajiramandravi.com/current-affairs/indias-maritime-self-reliance/",
+     "time": "2026-12-26T14:55:15+09:00",
+     "lang": "en",
+     "summary": "인도는 6,972억5천만 루피 조선 지원책으로 선박 456척 규모 계약을 원칙 승인했다. 다만 세계 수주잔량 점유율은 0.5%에 그치고 환적·컨테이너 생산도 과제다.",
+     "title_ko": "인도의 해양 자립: 해운·조선·선원의 과제"
+    },
+    {
+     "title": "How Big Is Russia’s Shadow Fleet?",
+     "source": "The Defense Post",
+     "link": "https://thedefensepost.com/2026/12/25/how-big-is-russias-shadow-fleet/",
+     "time": "2026-12-26T11:34:02+09:00",
+     "lang": "en",
+     "summary": "러시아 그림자 선단은 제재를 피해 원유를 수송하는 노후 유조선망이다. 영국은 6월 700척 이상으로 추산했고, EU는 12월까지 735척 넘게 제재 명단에 올렸다.",
+     "title_ko": "러시아의 그림자 선단은 얼마나 클까?"
+    },
+    {
+     "title": "Ukraine Auctions Damaged Ship as US Disables Cargo Vessel",
+     "source": "cwibc.co.id",
+     "link": "https://cwibc.co.id/en/ukraine-us-damaged-cargo-ships",
+     "time": "2026-12-26T10:51:49+09:00",
+     "lang": "en",
+     "summary": "우크라이나는 드론에 피격된 7,900DWT 화물선을 12월 29일 약 63만2천달러부터 경매한다. 미군은 22일 오만만에서 봉쇄 회피 혐의 벌크선의 추진장치를 타격했다.",
+     "title_ko": "우크라이나는 손상 선박 경매, 미국은 화물선 무력화"
+    },
+    {
+     "title": "삼성중공업, 수주 94% 채웠는데 목표가 줄하향…’중국 78%’에 발목",
+     "source": "뉴스필드",
+     "link": "https://newsfield.net/%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85-%EC%88%98%EC%A3%BC-94-%EC%B1%84%EC%9B%A0%EB%8A%94%EB%8D%B0-%EB%AA%A9%ED%91%9C%EA%B0%80-%EC%A4%84%ED%95%98%ED%96%A5%EC%A4%91%EA%B5%AD-78/",
+     "time": "2026-12-26T09:58:43+09:00",
+     "lang": "ko",
+     "summary": "삼성중공업은 올해 수주 목표의 94%를 채웠고 3분기 영업이익도 42% 늘었다. 그러나 중국 추격 우려에 유진투자증권은 목표주가를 34% 낮췄다."
+    },
+    {
+     "title": "중고 유조선시장 '활활'…\"주역은 한국\"",
+     "source": "해양통신",
+     "link": "https://oceanpress.co.kr/news/article.html?no=32232",
+     "time": "2026-12-26T09:50:45+09:00",
+     "lang": "ko",
+     "summary": "올해 중고 유조선 거래는 646척으로 49.5% 늘었고 거래액은 약 250억달러로 배 이상 증가했다. VLCC가 성장을 주도했으며 한국 건조선이 약 45%를 차지했다."
+    },
+    {
+     "title": "조선주 리레이팅은 '상선 밖'에서… 엔진·FDC·MASGA가 열쇠",
+     "source": "한국경제",
+     "link": "https://www.hankyung.com/article/202612252257i",
+     "time": "2026-12-26T09:00:08+09:00",
+     "lang": "ko",
+     "summary": "조선업계는 중국 증설과 상선 발주 둔화 우려로 주가 조정을 겪고 있다. 견고한 실적 전망 속에 AI 데이터센터용 엔진, 부유식 데이터센터 등 신사업으로 반등을 모색한다."
+    },
+    {
+     "title": "조선 시장 호황, 수주 잔고 2031년까지 밀려…선주들 프리미엄 전매로 차익 실현",
+     "source": "www.cn-insight.kr",
+     "link": "https://www.cn-insight.kr/news/articleView.html?idxno=3943",
+     "time": "2026-12-26T07:49:26+09:00",
+     "lang": "ko",
+     "summary": "VLCC 신조선가가 1억3200만달러로 최고치를 찍었고 한국 3사의 2029년 슬롯은 사실상 매진됐다. 인도 부족에 선주들은 건조 중인 선박을 웃돈 받고 전매하고 있다."
+    },
+    {
+     "title": "중국 조선업 수주 급증 이면의 인도 병목…2030년 LNG선 추가 건조 여력 84%는 한국",
+     "source": "아시아투데이",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261226010010360",
+     "time": "2026-12-26T07:00:47+09:00",
+     "lang": "ko",
+     "summary": ""
+    },
+    {
+     "title": "내빙선 넘어 수리조선·기자재까지…해진공, 북극항로 금융지원 늘린다",
+     "source": "파이낸셜뉴스",
+     "link": "https://www.fnnews.com/news/202612221530510139",
+     "time": "2026-12-26T06:59:00+09:00",
+     "lang": "ko",
+     "summary": "해양진흥공사가 북극항로 금융지원을 선박 확보에서 수리조선·기자재 등 연관산업으로 넓히는 방안을 검토한다. 용역을 통해 금융상품과 펀드 모델을 마련할 계획이다."
+    },
+    {
+     "title": "부산 이전 해운기업에 대해 선박 확보부터 직원 정착까지 지원한다",
+     "source": "서울Pn",
+     "link": "https://go.seoul.co.kr/news/prnewsView.php?id=461736",
+     "time": "2026-12-26T06:17:53+09:00",
+     "lang": "ko",
+     "summary": "해수부·부산시·해양진흥공사가 부산 이전 선사 지원책을 발표했다. 내년 친환경 선박 건조에 121억원, 이주 직원 정착에 10.4억원을 지원하고 금융 혜택도 준다."
+    }
+   ]
+  },
+  {
+   "name": "관심 회사",
+   "icon": "🏢",
+   "lang": "ko",
+   "items": [
+    {
+     "title": "해운주 약세 속 HMM 0.8%대 하락…KSS해운은 0.1%대 상승 전환",
+     "source": "CBC뉴스",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639295",
+     "time": "2026-12-26T13:10:00+09:00",
+     "lang": "ko",
+     "summary": "24일 정규장에서 해운주가 일제히 하락해 HMM은 23,900원(-0.62%), STX그린로지스는 1,602원(-1.23%)에 마감했다. KSS해운은 애프터마켓에서 10,870원(+0.18%)으로 상승 전환했다."
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "headline": "SCFI 5주째 상승 속 진도 기름유출·중동 리스크, 2027년 운임 하락 경고",
+  "sections": [
+   {
+    "name": "해운 시황·운임",
+    "points": [
+     {
+      "text": "SCFI 3881.20으로 5주 연속 상승, 북유럽 6.91%·남미 동안 21.75% 급등했습니다.",
+      "refs": [
+       6,
+       7
+      ]
+     },
+     {
+      "text": "2027년은 선복 증가로 컨테이너 운임 하락이 예상되며, 스팟 약 25% 하락 전망도 나왔습니다.",
+      "refs": [
+       8,
+       12,
+       13
+      ]
+     },
+     {
+      "text": "이란은 호르무즈에서 유조선의 기뢰 피해를 주장했으나 독립 검증되지 않았습니다.",
+      "refs": [
+       2
+      ]
+     },
+     {
+      "text": "1월 1일 러시아산 LNG 반입 금지를 앞두고 야말 LNG선들이 EU행을 서두르고 있습니다.",
+      "refs": [
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "name": "선박관리·안전·선원",
+    "points": [
+     {
+      "text": "진도 해상 충돌로 벙커C유 약 422㎘ 유출 추정, 26일 현재 오염 피해 신고는 없습니다.",
+      "refs": [
+       1,
+       10,
+       11,
+       18
+      ]
+     },
+     {
+      "text": "해경은 화물선 선장과 유조선 3등항해사를 입건하고 VDR·항적을 분석 중입니다.",
+      "refs": [
+       13,
+       16
+      ]
+     },
+     {
+      "text": "호르무즈 통항은 하루 평균 7.4회에 그치고, 미군은 오만만에서 화물선을 타격했습니다.",
+      "refs": [
+       3,
+       6
+      ]
+     },
+     {
+      "text": "쿠바 인근 미 군함 출현으로 긴장이 커졌고, 도미니카공화국은 쿠바행 디젤을 압수했습니다.",
+      "refs": [
+       4,
+       5,
+       8,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "name": "규제·환경(IMO)",
+    "points": [
+     {
+      "text": "광저우 Haijia 터미널이 자동차운반선에 첫 LNG 벙커링을 해 연료 공급망이 넓어졌습니다.",
+      "refs": [
+       3
+      ]
+     },
+     {
+      "text": "선박해양플랜트연구소의 1만5천TEU급 원자력 컨선 개념설계가 ABS 원칙승인을 받았습니다.",
+      "refs": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "name": "항만·물류",
+    "points": [
+     {
+      "text": "인천항만공사는 1월 1일 미래사업단·AX혁신실을 신설하는 조직개편을 단행합니다.",
+      "refs": [
+       9,
+       13,
+       14,
+       17
+      ]
+     },
+     {
+      "text": "해수부는 내년 북극항로 시범운항을 2~3회로 늘리고 자동차운반선·벌크선도 투입합니다.",
+      "refs": [
+       20
+      ]
+     },
+     {
+      "text": "치타공항은 12월 23일까지 341만8,600TEU를 처리해 지난해 연간 실적을 넘었습니다.",
+      "refs": [
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "name": "조선·선박금융",
+    "points": [
+     {
+      "text": "VLCC 신조선가가 1억3200만달러로 최고치, 한국 3사의 2029년 슬롯은 사실상 매진입니다.",
+      "refs": [
+       16
+      ]
+     },
+     {
+      "text": "올해 중고 유조선 거래는 646척으로 49.5% 늘었고 거래액은 배 이상 증가했습니다.",
+      "refs": [
+       14
+      ]
+     },
+     {
+      "text": "조선 3사 실적은 호조지만 중국의 수주 추격으로 경쟁 우려가 커지고 있습니다.",
+      "refs": [
+       3,
+       13,
+       15
+      ]
+     },
+     {
+      "text": "부산 이전 선사 지원책이 나왔고, 해진공은 북극항로 금융지원 확대를 검토합니다.",
+      "refs": [
+       18,
+       19
+      ]
+     }
+    ]
+   },
+   {
+    "name": "관심 회사",
+    "points": [
+     {
+      "text": "24일 정규장에서 해운주가 일제히 하락해 HMM은 23,900원에 마감했습니다.",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "text": "KSS해운은 애프터마켓에서 10,870원(+0.18%)으로 상승 전환했습니다.",
+      "refs": [
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "checkpoints": [
+   "진도 충돌 사고를 계기로 당직·항해 경계 절차와 유류오염 비상대응 계획을 점검하세요.",
+   "호르무즈·오만만 운항 선박은 통항 위험, 봉쇄 조치, 보험·보안 비용을 출항 전에 확인하세요.",
+   "2027년 운임 하락 전망에 대비해 선박 운영비 예산과 연료 절감 방안(트림 최적화 등)을 검토하세요."
+  ],
+  "indices": [
+   {
+    "name": "SCFI",
+    "value": "3,881.20",
+    "change": "+1.79%",
+    "note": "12/25 발표"
+   }
+  ]
+ }
+}
