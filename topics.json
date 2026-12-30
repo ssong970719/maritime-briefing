@@ -1,6 +1,7 @@
 {
   "title": "오늘의 해운 브리핑",
   "hours": 36,
+  "dedupe_days": 7,
   "keep_days": 400,
   "exclude_sources": [
     "Vietnam.vn",

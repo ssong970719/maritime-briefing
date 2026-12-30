@@ -69,6 +69,24 @@ def collect():
     sections = []
     pri = [norm(x) for x in CONFIG.get("priority_sources", [])]
 
+    # 지난 브리핑(기본 7일)에 이미 실린 기사는 다시 싣지 않는다 — 같은 링크 또는 거의 같은 제목
+    past_links, past_titles = set(), []
+    today = now.strftime("%Y-%m-%d")
+    for f in sorted(ARCHIVE.glob("2*.json"), reverse=True):
+        if f.stem >= today:
+            continue
+        if f.stem < (now - timedelta(days=CONFIG.get("dedupe_days", 7))).strftime("%Y-%m-%d"):
+            break
+        try:
+            for s in json.loads(f.read_text(encoding="utf-8")).get("sections", []):
+                for x in s.get("items", []):
+                    past_links.add(x.get("link", ""))
+                    past_titles.append(x.get("title", ""))
+        except Exception as e:
+            print(f"  ! 지난 브리핑 {f.name}: {e}", file=sys.stderr)
+    past_links.discard("")
+    n_dup = [0]
+
     def gather(queries, lang, name):
         pool = []
         for q in queries:
@@ -89,6 +107,9 @@ def collect():
             if req and not any(k.lower() in it["title"].lower() for k in req):
                 continue
             if any(similar(it["title"], s) for s in seen):
+                continue
+            if it["link"] in past_links or any(similar(it["title"], t) for t in past_titles):
+                n_dup[0] += 1
                 continue
             if sum(x["source"] == it["source"] for x in list(already) + picked) >= CONFIG.get("per_source_max", 4):
                 continue
@@ -117,6 +138,7 @@ def collect():
         picked.sort(key=lambda x: (any(p and p in norm(x["source"]) for p in pri), x["time"]), reverse=True)
         sections.append({"name": sec["name"], "icon": sec.get("icon", ""), "lang": sec.get("lang", "ko"),
                          "items": picked})
+    print(f"  지난 {CONFIG.get('dedupe_days', 7)}일 브리핑과 겹쳐 뺀 기사: {n_dup[0]}건")
     return {"date": now.strftime("%Y-%m-%d"), "generated": now.isoformat(timespec="minutes"),
             "market": fetch_market(), "sections": sections}
 
